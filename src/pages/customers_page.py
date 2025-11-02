@@ -121,39 +121,8 @@ class CustomersPage(BasePage):
         """Возвращает список имён (First Name)."""
         return [customer["first_name"] for customer in self.get_customers()]
 
-    # def sort_by_first_name(self):
-    #     """Кликает по заголовку First Name для сортировки таблицы."""
-    #     self.wait.until(EC.presence_of_all_elements_located(self.TABLE_ROWS))
-    #     header = self.wait.until(EC.visibility_of_element_located(self.FIRST_NAME_HEADER))
-    #     self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", header)
-    #     self.driver.execute_script("arguments[0].click();", header)
-    #     time.sleep(1)  # даём таблице обновиться; при желании заменить на явное ожидание
-
-    # from selenium.webdriver.support import expected_conditions as EC
-    #
-    # def sort_by_first_name(self):
-    #     # ждём, пока строки появятся
-    #     self.wait.until(EC.presence_of_all_elements_located(self.TABLE_ROWS))
-    #
-    #     header = self.wait.until(EC.presence_of_element_located(self.FIRST_NAME_HEADER))
-    #     self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", header)
-    #     self.driver.execute_script("arguments[0].click();", header)
-    #
-    #     # даём Angular обновить таблицу
-    #     time.sleep(1)
-
     from selenium.webdriver.support import expected_conditions as EC
 
-    # def sort_by_first_name(self):
-    #     # Ждём, пока строки появятся
-    #     self.wait.until(EC.presence_of_all_elements_located(self.TABLE_ROWS))
-    #
-    #     header = self.wait.until(EC.presence_of_element_located(self.FIRST_NAME_HEADER))
-    #     self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", header)
-    #     self.driver.execute_script("arguments[0].click();", header)
-    #
-    #     # даём Angular время обновить таблицу (1-2 секунды)
-    #     time.sleep(1)
 
     def sort_by_first_name(self, order: str = "asc"):
         """Сортирует клиентов по имени, гарантируя нужный порядок (asc|desc)."""
