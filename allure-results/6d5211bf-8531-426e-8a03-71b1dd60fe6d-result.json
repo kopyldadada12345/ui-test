@@ -1,0 +1,1 @@
+{"name": "test_delete_customer_closest_to_average_length", "status": "passed", "start": 1762690906503, "stop": 1762690942499, "uuid": "982ff234-e1b8-467c-ad5a-8cefc061f3db", "testCaseId": "c78c5366323f94f8af607725b7cd11af", "fullName": "tests.test_delete_customer#test_delete_customer_closest_to_average_length", "titlePath": ["tests", "test_delete_customer.py"]}

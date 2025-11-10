@@ -1,6 +1,6 @@
 import pytest
-
 from src.pages.manager_page import ManagerPage
+
 from src.utils.data_generators import (
     generate_post_code,
     generate_first_name_from_post_code,
@@ -10,7 +10,7 @@ from src.utils.data_generators import (
 
 @pytest.mark.ui
 def test_add_customer(driver, base_url):
-    manager_page = ManagerPage(driver).open_page(base_url)
+    manager_page = ManagerPage(driver, base_url).open()
     add_customer_page = manager_page.go_to_add_customer()
 
     post_code = generate_post_code()

@@ -1,6 +1,7 @@
+
 import os
-import pytest
 import allure
+import pytest
 
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
@@ -12,7 +13,7 @@ def pytest_addoption(parser: pytest.Parser) -> None:
     parser.addoption(
         "--base-url",
         action="store",
-        default="https://www.globalsqa.com/angularJs-protractor/BankingProject/#/manager",
+        default="https://www.globalsqa.com",  # ← только домен!
         help="Базовый URL тестируемого приложения",
     )
     parser.addoption(
@@ -25,24 +26,32 @@ def pytest_addoption(parser: pytest.Parser) -> None:
 
 @pytest.fixture(scope="session")
 def base_url(pytestconfig: pytest.Config) -> str:
-    return pytestconfig.getoption("--base-url")
+    return pytestconfig.getoption("--base-url").rstrip("/")
+
+
+@pytest.fixture(scope="session")
+def chrome_driver_path() -> str:
+    """
+    Один раз за сессию скачивает (или берёт из кеша) ChromeDriver и выдаёт путь к бинарнику.
+    """
+    return ChromeDriverManager().install()
 
 
 @pytest.fixture
-def driver(pytestconfig: pytest.Config):
-    chrome_options = Options()
-    chrome_options.add_argument("--window-size=1920,1080")
-    chrome_options.add_argument("--disable-dev-shm-usage")
-    chrome_options.add_argument("--no-sandbox")
-    if pytestconfig.getoption("--headless") or os.getenv("CI", "false").lower() == "true":
-        chrome_options.add_argument("--headless=new")
+def driver(chrome_driver_path: str, pytestconfig: pytest.Config):
+    options = Options()
+    options.add_argument("--window-size=1920,1080")
+    options.add_argument("--disable-dev-shm-usage")
+    options.add_argument("--no-sandbox")
 
-    service = Service(ChromeDriverManager().install())
-    driver_instance = webdriver.Chrome(service=service, options=chrome_options)
-    driver_instance.implicitly_wait(2)
+    if pytestconfig.getoption("--headless") or os.getenv("CI", "false").lower() == "true":
+        options.add_argument("--headless=new")
+        options.add_argument("--disable-gpu")
+
+    service = Service(executable_path=chrome_driver_path)
+    driver_instance = webdriver.Chrome(service=service, options=options)
 
     yield driver_instance
-
     driver_instance.quit()
 
 
@@ -51,16 +60,16 @@ def pytest_runtest_makereport(item: pytest.Item, call: pytest.CallInfo):
     outcome = yield
     report = outcome.get_result()
 
-    if report.when == "call" and report.failed:
+    if report.when in ("setup", "call") and report.failed:
         driver_instance = item.funcargs.get("driver")
         if driver_instance:
             allure.attach(
                 driver_instance.get_screenshot_as_png(),
-                name="screenshot_on_failure",
+                name=f"screenshot_on_failure_{report.when}",
                 attachment_type=allure.attachment_type.PNG,
             )
             allure.attach(
                 driver_instance.page_source,
-                name="page_source_on_failure",
+                name=f"page_source_on_failure_{report.when}",
                 attachment_type=allure.attachment_type.XML,
             )

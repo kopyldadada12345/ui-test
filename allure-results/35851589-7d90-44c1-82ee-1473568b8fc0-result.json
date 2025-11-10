@@ -1,0 +1,1 @@
+{"name": "test_sort_customers_by_first_name", "status": "passed", "start": 1762690905471, "stop": 1762690942499, "uuid": "0bf9ea9f-e05d-49fc-8e35-34ebc8ea4151", "testCaseId": "c6858001f3efe2b6e16910c19ec94889", "fullName": "tests.test_sort_customers#test_sort_customers_by_first_name", "titlePath": ["tests", "test_sort_customers.py"]}

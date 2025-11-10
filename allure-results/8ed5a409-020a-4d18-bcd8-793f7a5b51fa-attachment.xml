@@ -1,0 +1,1574 @@
+<html lang="en-US" style="" class=" js flexbox canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths"><!--<![endif]--><head>
+    <script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-7X7CX2NTS7&amp;cx=c&amp;gtm=4e5b60h2"></script><script data-ad-client="ca-pub-2878895907861435" async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+
+	<!-- Basic Page Needs
+  ================================================== -->
+	<meta charset="UTF-8">
+	
+		<title>Home - GlobalSQA</title>
+
+	
+	<meta property="fb:pages" content="236742729828534">
+
+
+	<!-- Mobile Specific Metas
+	================================================== -->
+			<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+		
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/x-icon" href="https://www.globalsqa.com/wp-content/themes/Savia/images/favicon.png">		
+		
+	<script type="text/javascript">
+/* <![CDATA[ */
+window.JetpackScriptData = {"site":{"icon":"","title":"GlobalSQA","host":"unknown","is_wpcom_platform":false}};
+/* ]]> */
+</script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v25.6 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Home - GlobalSQA</title>
+	<link rel="canonical" href="https://www.globalsqa.com/">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Home - GlobalSQA">
+	<meta property="og:description" content="Unleash Business Potential Through AI Automation Monitoring Consultation Optimization Empower your journey with seamless solutions! Get expert assistance in AI, Automation, Monitoring, Consultation, and Optimization. Elevate your experience with tailored support tailored to your needs Contact Us Automate, Analyze, Achieve Your trusted partner in AI, Automation, and Process Optimization Our team of experts helps you navigate the complexities of AI, identify automation opportunities, and deliver custom solutions that drive real results. AI-Powered Software Development Develop AI-powered solutions to streamline workflows, predict maintenance needs, and improve overall operational efficiency. Process Automation &amp; Optimization We identify areas for automation and implement solutions that improve efficiency and reduce costs. End-to-End Project Management We manage your projects from ideation to implementation, ensuring success every step of the way. Accelerated Development &amp; Quality Assurance Help you reduce time-to-market and ensure your software products meet best practices and quality standards. Data Analytics &amp; AI Consulting Unlock the hidden potential of your data with our data analysis expertise and AI consulting services Empowering the Community We believe in fostering the future by offering free resources that empower learners of all levels. Latest Post Free Elasticsearch eBooks Free Deep Learning eBooks Shell Sort Merge Sort Lexiographic Sort Bubble Sort Insertion Sort Quick Sort Sum of diagonal elements using Comprehension Reverse a number">
+	<meta property="og:url" content="https://www.globalsqa.com/">
+	<meta property="og:site_name" content="GlobalSQA">
+	<meta property="article:publisher" content="http://facebook.com/globalsqa">
+	<meta property="article:modified_time" content="2024-05-07T11:44:36+00:00">
+	<meta property="og:image" content="https://www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888-768x781.png">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@Global_SQA">
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.globalsqa.com/","url":"https://www.globalsqa.com/","name":"Home - GlobalSQA","isPartOf":{"@id":"https://www.globalsqa.com/#website"},"about":{"@id":"https://www.globalsqa.com/#organization"},"primaryImageOfPage":{"@id":"https://www.globalsqa.com/#primaryimage"},"image":{"@id":"https://www.globalsqa.com/#primaryimage"},"thumbnailUrl":"https://www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888-768x781.png","datePublished":"2023-12-05T14:29:47+00:00","dateModified":"2024-05-07T11:44:36+00:00","breadcrumb":{"@id":"https://www.globalsqa.com/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.globalsqa.com/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https://www.globalsqa.com/#primaryimage","url":"https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?fit=778%2C791&ssl=1","contentUrl":"https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?fit=778%2C791&ssl=1","width":778,"height":791},{"@type":"BreadcrumbList","@id":"https://www.globalsqa.com/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://www.globalsqa.com/#website","url":"https://www.globalsqa.com/","name":"GlobalSQA","description":"","publisher":{"@id":"https://www.globalsqa.com/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.globalsqa.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://www.globalsqa.com/#organization","name":"GlobalSQA","url":"https://www.globalsqa.com/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://www.globalsqa.com/#/schema/logo/image/","url":"https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2016/05/FB_Logo-3.png?fit=200%2C125&ssl=1","contentUrl":"https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2016/05/FB_Logo-3.png?fit=200%2C125&ssl=1","width":200,"height":125,"caption":"GlobalSQA"},"image":{"@id":"https://www.globalsqa.com/#/schema/logo/image/"},"sameAs":["http://facebook.com/globalsqa","https://x.com/Global_SQA"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel="dns-prefetch" href="//secure.gravatar.com">
+<link rel="dns-prefetch" href="//stats.wp.com">
+<link rel="dns-prefetch" href="//fonts.googleapis.com">
+<link rel="dns-prefetch" href="//use.fontawesome.com">
+<link rel="dns-prefetch" href="//v0.wordpress.com">
+<link rel="dns-prefetch" href="//jetpack.wordpress.com">
+<link rel="dns-prefetch" href="//s0.wp.com">
+<link rel="dns-prefetch" href="//public-api.wordpress.com">
+<link rel="dns-prefetch" href="//0.gravatar.com">
+<link rel="dns-prefetch" href="//1.gravatar.com">
+<link rel="dns-prefetch" href="//2.gravatar.com">
+<link rel="dns-prefetch" href="//widgets.wp.com">
+<link rel="dns-prefetch" href="//www.googletagmanager.com">
+<link rel="dns-prefetch" href="//pagead2.googlesyndication.com">
+<link rel="preconnect" href="//i0.wp.com">
+<link rel="preconnect" href="//c0.wp.com">
+<link rel="alternate" type="application/rss+xml" title="GlobalSQA » Feed" href="https://www.globalsqa.com/feed/">
+<link rel="alternate" type="application/rss+xml" title="GlobalSQA » Comments Feed" href="https://www.globalsqa.com/comments/feed/">
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.globalsqa.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.7.4"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\u2b1b","\ud83d\udc26\u200b\u2b1b")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<link rel="stylesheet" id="animate-plugin-css" href="https://www.globalsqa.com/wp-content/plugins/animate/stylesheets/app.css?ver=0.5" type="text/css" media="all">
+<link rel="stylesheet" id="litespeed-cache-dummy-css" href="https://www.globalsqa.com/wp-content/plugins/litespeed-cache/assets/css/litespeed-dummy.css?ver=6.7.4" type="text/css" media="all">
+<link rel="stylesheet" id="urvanov_syntax_highlighter-css" href="https://www.globalsqa.com/wp-content/plugins/urvanov-syntax-highlighter/css/min/urvanov_syntax_highlighter.min.css?ver=2.8.40" type="text/css" media="all">
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel="stylesheet" id="edsanimate-block-style-css" href="https://www.globalsqa.com/wp-content/plugins/animate-it/assets/css/block-style.css?ver=1753853275" type="text/css" media="all">
+<link rel="stylesheet" id="mediaelement-css" href="https://c0.wp.com/c/6.7.4/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="wp-mediaelement-css" href="https://c0.wp.com/c/6.7.4/wp-includes/js/mediaelement/wp-mediaelement.min.css" type="text/css" media="all">
+<style id="jetpack-sharing-buttons-style-inline-css" type="text/css">
+.jetpack-sharing-buttons__services-list{display:flex;flex-direction:row;flex-wrap:wrap;gap:0;list-style-type:none;margin:5px;padding:0}.jetpack-sharing-buttons__services-list.has-small-icon-size{font-size:12px}.jetpack-sharing-buttons__services-list.has-normal-icon-size{font-size:16px}.jetpack-sharing-buttons__services-list.has-large-icon-size{font-size:24px}.jetpack-sharing-buttons__services-list.has-huge-icon-size{font-size:36px}@media print{.jetpack-sharing-buttons__services-list{display:none!important}}.editor-styles-wrapper .wp-block-jetpack-sharing-buttons{gap:0;padding-inline-start:0}ul.jetpack-sharing-buttons__services-list.has-background{padding:1.25em 2.375em}
+</style>
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel="stylesheet" id="dashicons-css" href="https://c0.wp.com/c/6.7.4/wp-includes/css/dashicons.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="admin-bar-css" href="https://c0.wp.com/c/6.7.4/wp-includes/css/admin-bar.min.css" type="text/css" media="all">
+<style id="admin-bar-inline-css" type="text/css">
+
+    /* Hide CanvasJS credits for P404 charts specifically */
+    #p404RedirectChart .canvasjs-chart-credit {
+        display: none !important;
+    }
+    
+    #p404RedirectChart canvas {
+        border-radius: 6px;
+    }
+
+    .p404-redirect-adminbar-weekly-title {
+        font-weight: bold;
+        font-size: 14px;
+        color: #fff;
+        margin-bottom: 6px;
+    }
+
+    #wpadminbar #wp-admin-bar-p404_free_top_button .ab-icon:before {
+        content: "\f103";
+        color: #dc3545;
+        top: 3px;
+    }
+    
+    #wp-admin-bar-p404_free_top_button .ab-item {
+        min-width: 80px !important;
+        padding: 0px !important;
+    }
+    
+    /* Ensure proper positioning and z-index for P404 dropdown */
+    .p404-redirect-adminbar-dropdown-wrap { 
+        min-width: 0; 
+        padding: 0;
+        position: static !important;
+    }
+    
+    #wpadminbar #wp-admin-bar-p404_free_top_button_dropdown {
+        position: static !important;
+    }
+    
+    #wpadminbar #wp-admin-bar-p404_free_top_button_dropdown .ab-item {
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    
+    .p404-redirect-dropdown-container {
+        min-width: 340px;
+        padding: 18px 18px 12px 18px;
+        background: #23282d !important;
+        color: #fff;
+        border-radius: 12px;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+        margin-top: 10px;
+        position: relative !important;
+        z-index: 999999 !important;
+        display: block !important;
+        border: 1px solid #444;
+    }
+    
+    /* Ensure P404 dropdown appears on hover */
+    #wpadminbar #wp-admin-bar-p404_free_top_button .p404-redirect-dropdown-container { 
+        display: none !important;
+    }
+    
+    #wpadminbar #wp-admin-bar-p404_free_top_button:hover .p404-redirect-dropdown-container { 
+        display: block !important;
+    }
+    
+    #wpadminbar #wp-admin-bar-p404_free_top_button:hover #wp-admin-bar-p404_free_top_button_dropdown .p404-redirect-dropdown-container {
+        display: block !important;
+    }
+    
+    .p404-redirect-card {
+        background: #2c3338;
+        border-radius: 8px;
+        padding: 18px 18px 12px 18px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        border: 1px solid #444;
+    }
+    
+    .p404-redirect-btn {
+        display: inline-block;
+        background: #dc3545;
+        color: #fff !important;
+        font-weight: bold;
+        padding: 5px 22px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 17px;
+        transition: background 0.2s, box-shadow 0.2s;
+        margin-top: 8px;
+        box-shadow: 0 2px 8px rgba(220,53,69,0.15);
+        text-align: center;
+        line-height: 1.6;
+    }
+    
+    .p404-redirect-btn:hover {
+        background: #c82333;
+        color: #fff !important;
+        box-shadow: 0 4px 16px rgba(220,53,69,0.25);
+    }
+    
+    /* Prevent conflicts with other admin bar dropdowns */
+    #wpadminbar .ab-top-menu > li:hover > .ab-item,
+    #wpadminbar .ab-top-menu > li.hover > .ab-item {
+        z-index: auto;
+    }
+    
+    #wpadminbar #wp-admin-bar-p404_free_top_button:hover > .ab-item {
+        z-index: 999998 !important;
+    }
+    
+
+			.admin-bar {
+				position: inherit !important;
+				top: auto !important;
+			}
+			.admin-bar .goog-te-banner-frame {
+				top: 32px !important
+			}
+			@media screen and (max-width: 782px) {
+				.admin-bar .goog-te-banner-frame {
+					top: 46px !important;
+				}
+			}
+			@media screen and (max-width: 480px) {
+				.admin-bar .goog-te-banner-frame {
+					position: absolute;
+				}
+			}
+		
+</style>
+<link rel="stylesheet" id="edsanimate-animo-css-css" href="https://www.globalsqa.com/wp-content/plugins/animate-it/assets/css/animate-animo.css?ver=6.7.4" type="text/css" media="all">
+<link rel="stylesheet" id="custom-style-css" href="https://www.globalsqa.com/wp-content/plugins/animated-icon-banner-for-visual-composer/./vc_doo_banner.css?ver=20120208" type="text/css" media="all">
+<link rel="stylesheet" id="contact-form-7-css" href="https://www.globalsqa.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1" type="text/css" media="all">
+<link rel="stylesheet" id="wpProQuiz_front_style-css" href="https://www.globalsqa.com/wp-content/plugins/wp-pro-quiz/css/wpProQuiz_front.min.css?ver=0.37" type="text/css" media="all">
+<link rel="stylesheet" id="boc-style-css" href="https://www.globalsqa.com/wp-content/themes/Savia/style.css?ver=6.7.4" type="text/css" media="all">
+<style id="boc-style-inline-css" type="text/css">
+
+		
+			.light_menu #menu > ul > li > div { border-top: 2px solid #077cf9; }
+			.light_menu #menu > ul > li:hover > a { border-bottom: 2px solid #077cf9; }
+			.light_menu #menu > ul > li:hover > a.no_border { border-bottom: none; }
+
+			.dark_menu #menu > ul > li > div { border-top: 2px solid #077cf9; }
+			.dark_menu #menu > ul > li:hover > a { border-bottom: 2px solid #077cf9; }
+			.dark_menu #menu > ul > li:hover > a.no_border { border-bottom: none; }
+				
+			.custom_menu #menu > ul > li ul > li > a:hover { background-color: #077cf9;}
+			.custom_menu #menu > ul > li:hover > a { border-bottom: 2px solid #077cf9; }
+			.custom_menu #menu > ul > li:hover > a.no_border { border-bottom: none; }
+				
+			.custom_menu2 #menu > ul > li > div { border-top: 2px solid #077cf9;}
+			.custom_menu2 #menu > ul > li:hover > a { border-bottom: 2px solid #077cf9; }
+			.custom_menu2 #menu > ul > li:hover > a.no_border { border-bottom: 2px solid transparent; }
+				
+			.custom_menu3 #menu > ul > li > div { border-top: 2px solid #077cf9;}
+			.custom_menu3 #menu > ul > li:hover > a { border-bottom: 2px solid #077cf9; }
+			.custom_menu3 #menu > ul > li:hover > a.no_border { border-bottom: none; }
+				
+			.custom_menu4 #menu > ul > li > div { border-top: 2px solid #077cf9;}
+			.custom_menu4 #menu > ul > li:hover > a { border-bottom: 2px solid #077cf9; }
+			.custom_menu4 #menu > ul > li ul > li > a:hover { background-color: #077cf9;}
+			.custom_menu4 #menu > ul > li:hover > a.no_border { border-bottom: none; }
+
+			.custom_menu5 #menu > ul > li:hover > a { background-color: #077cf9;}
+			.custom_menu5 #menu > ul > li ul > li > a:hover { background-color: #077cf9;}
+				
+				
+			.custom_menu6 #menu > ul > li ul > li > a:hover { background-color: #077cf9;}
+			.custom_menu6 #menu > ul > li:hover > a { border-top: 2px solid #077cf9;}
+				
+			.custom_menu7 #menu > ul > li ul > li > a:hover { background-color: #077cf9;}
+			.custom_menu7 #menu > ul > li:hover > a { border-top: 2px solid #077cf9;}
+				
+			.custom_menu8 #menu > ul > li ul > li > a:hover { background-color: #077cf9;}
+			.custom_menu8 #menu > ul > li:hover > a { border-top: 2px solid #077cf9;}
+		
+        
+		#footer {
+			position: relative;
+		}
+
+</style>
+<link rel="stylesheet" id="boc-responsive-style-css" href="https://www.globalsqa.com/wp-content/themes/Savia/stylesheets/responsive.css?ver=6.7.4" type="text/css" media="all">
+<link rel="stylesheet" id="boc-fonts-css" href="https://fonts.googleapis.com/css?family=Open+Sans%3A300italic%2C400italic%2C600italic%2C400%2C300%2C600%2C700%7CDroid+Serif%3A400%2C700%2C400italic%2C700italic&amp;ver=6.7.4" type="text/css" media="all">
+<link rel="stylesheet" id="zoom-style-css" href="https://www.globalsqa.com/wp-content/themes/Savia/stylesheets/jquery.jqzoom.css?ver=6.7.4" type="text/css" media="all">
+<link rel="stylesheet" id="jetpack_likes-css" href="https://c0.wp.com/p/jetpack/14.8/modules/likes/style.css" type="text/css" media="all">
+<style id="akismet-widget-style-inline-css" type="text/css">
+
+			.a-stats {
+				--akismet-color-mid-green: #357b49;
+				--akismet-color-white: #fff;
+				--akismet-color-light-grey: #f6f7f7;
+
+				max-width: 350px;
+				width: auto;
+			}
+
+			.a-stats * {
+				all: unset;
+				box-sizing: border-box;
+			}
+
+			.a-stats strong {
+				font-weight: 600;
+			}
+
+			.a-stats a.a-stats__link,
+			.a-stats a.a-stats__link:visited,
+			.a-stats a.a-stats__link:active {
+				background: var(--akismet-color-mid-green);
+				border: none;
+				box-shadow: none;
+				border-radius: 8px;
+				color: var(--akismet-color-white);
+				cursor: pointer;
+				display: block;
+				font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen-Sans', 'Ubuntu', 'Cantarell', 'Helvetica Neue', sans-serif;
+				font-weight: 500;
+				padding: 12px;
+				text-align: center;
+				text-decoration: none;
+				transition: all 0.2s ease;
+			}
+
+			/* Extra specificity to deal with TwentyTwentyOne focus style */
+			.widget .a-stats a.a-stats__link:focus {
+				background: var(--akismet-color-mid-green);
+				color: var(--akismet-color-white);
+				text-decoration: none;
+			}
+
+			.a-stats a.a-stats__link:hover {
+				filter: brightness(110%);
+				box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06), 0 0 2px rgba(0, 0, 0, 0.16);
+			}
+
+			.a-stats .count {
+				color: var(--akismet-color-white);
+				display: block;
+				font-size: 1.5em;
+				line-height: 1.4;
+				padding: 0 13px;
+				white-space: nowrap;
+			}
+		
+</style>
+<link rel="stylesheet" id="dry_awp_theme_style-css" href="https://www.globalsqa.com/wp-content/plugins/advanced-wp-columns/assets/css/awp-columns.css?ver=6.7.4" type="text/css" media="all">
+<style id="dry_awp_theme_style-inline-css" type="text/css">
+@media screen and (max-width: 1024px) {	.csColumn {		clear: both !important;		float: none !important;		text-align: center !important;		margin-left:  10% !important;		margin-right: 10% !important;		width: 80% !important;	}	.csColumnGap {		display: none !important;	}}
+</style>
+<link rel="stylesheet" id="elementor-frontend-css" href="https://www.globalsqa.com/wp-content/plugins/elementor/assets/css/frontend-lite.min.css?ver=3.18.0" type="text/css" media="all">
+<link rel="stylesheet" id="swiper-css" href="https://www.globalsqa.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5" type="text/css" media="all">
+<link rel="stylesheet" id="elementor-post-34704-css" href="https://www.globalsqa.com/wp-content/uploads/elementor/css/post-34704.css?ver=1701784648" type="text/css" media="all">
+<link rel="stylesheet" id="elementor-global-css" href="https://www.globalsqa.com/wp-content/uploads/elementor/css/global.css?ver=1701784650" type="text/css" media="all">
+<link rel="stylesheet" id="elementor-post-34707-css" href="https://www.globalsqa.com/wp-content/uploads/elementor/css/post-34707.css?ver=1715078706" type="text/css" media="all">
+<link rel="stylesheet" id="bfa-font-awesome-css" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css?ver=2.0.3" type="text/css" media="all">
+<link rel="stylesheet" id="bfa-font-awesome-v4-shim-css" href="https://use.fontawesome.com/releases/v5.15.4/css/v4-shims.css?ver=2.0.3" type="text/css" media="all">
+<style id="bfa-font-awesome-v4-shim-inline-css" type="text/css">
+
+			@font-face {
+				font-family: 'FontAwesome';
+				src: url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.eot'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.eot?#iefix') format('embedded-opentype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.woff2') format('woff2'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.woff') format('woff'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.ttf') format('truetype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.svg#fontawesome') format('svg');
+			}
+
+			@font-face {
+				font-family: 'FontAwesome';
+				src: url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.eot'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.eot?#iefix') format('embedded-opentype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.woff2') format('woff2'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.woff') format('woff'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.ttf') format('truetype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.svg#fontawesome') format('svg');
+			}
+
+			@font-face {
+				font-family: 'FontAwesome';
+				src: url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.eot'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.eot?#iefix') format('embedded-opentype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.woff2') format('woff2'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.woff') format('woff'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.ttf') format('truetype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.svg#fontawesome') format('svg');
+				unicode-range: U+F004-F005,U+F007,U+F017,U+F022,U+F024,U+F02E,U+F03E,U+F044,U+F057-F059,U+F06E,U+F070,U+F075,U+F07B-F07C,U+F080,U+F086,U+F089,U+F094,U+F09D,U+F0A0,U+F0A4-F0A7,U+F0C5,U+F0C7-F0C8,U+F0E0,U+F0EB,U+F0F3,U+F0F8,U+F0FE,U+F111,U+F118-F11A,U+F11C,U+F133,U+F144,U+F146,U+F14A,U+F14D-F14E,U+F150-F152,U+F15B-F15C,U+F164-F165,U+F185-F186,U+F191-F192,U+F1AD,U+F1C1-F1C9,U+F1CD,U+F1D8,U+F1E3,U+F1EA,U+F1F6,U+F1F9,U+F20A,U+F247-F249,U+F24D,U+F254-F25B,U+F25D,U+F267,U+F271-F274,U+F279,U+F28B,U+F28D,U+F2B5-F2B6,U+F2B9,U+F2BB,U+F2BD,U+F2C1-F2C2,U+F2D0,U+F2D2,U+F2DC,U+F2ED,U+F328,U+F358-F35B,U+F3A5,U+F3D1,U+F410,U+F4AD;
+			}
+		
+</style>
+<link rel="stylesheet" id="wpr-text-animations-css-css" href="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/css/lib/animations/text-animations.min.css?ver=1.7.1028" type="text/css" media="all">
+<link rel="stylesheet" id="wpr-addons-css-css" href="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/css/frontend.min.css?ver=1.7.1028" type="text/css" media="all">
+<link rel="stylesheet" id="font-awesome-5-all-css" href="https://www.globalsqa.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=1.7.1028" type="text/css" media="all">
+<link rel="stylesheet" id="google-fonts-1-css" href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto+Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CPoppins%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7COpen+Sans%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&amp;display=swap&amp;ver=6.7.4" type="text/css" media="all">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin=""><script type="text/javascript" data-cfasync="false" src="https://c0.wp.com/c/6.7.4/wp-includes/js/jquery/jquery.min.js" id="jquery-core-js"></script>
+<script type="text/javascript" data-cfasync="false" src="https://c0.wp.com/c/6.7.4/wp-includes/js/jquery/jquery-migrate.min.js" id="jquery-migrate-js"></script>
+<script type="text/javascript" id="urvanov_syntax_highlighter_js-js-extra">
+/* <![CDATA[ */
+var UrvanovSyntaxHighlighterSyntaxSettings = {"version":"2.8.40","is_admin":"0","ajaxurl":"https:\/\/www.globalsqa.com\/wp-admin\/admin-ajax.php","prefix":"urvanov-syntax-highlighter-","setting":"urvanov-syntax-highlighter-setting","selected":"urvanov-syntax-highlighter-setting-selected","changed":"urvanov-syntax-highlighter-setting-changed","special":"urvanov-syntax-highlighter-setting-special","orig_value":"data-orig-value","debug":""};
+var UrvanovSyntaxHighlighterSyntaxStrings = {"copy":"Copied to the clipboard","minimize":"Click To Expand Code"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/urvanov-syntax-highlighter/js/min/urvanov_syntax_highlighter.min.js?ver=2.8.40" id="urvanov_syntax_highlighter_js-js"></script>
+<script type="text/javascript" src="https://c0.wp.com/c/6.7.4/wp-includes/js/dist/hooks.min.js" id="wp-hooks-js"></script>
+<script type="text/javascript" src="https://c0.wp.com/c/6.7.4/wp-includes/js/dist/i18n.min.js" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/themes/Savia/js/libs.js?ver=6.7.4" id="jquery.easing-js"></script>
+<script type="text/javascript" id="savia.common-js-extra">
+/* <![CDATA[ */
+var JSParams = {"sticky_header":"1"};
+var JSFooterParams = {"fixed_footer":"0"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/themes/Savia/js/common.js?ver=6.7.4" id="savia.common-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/themes/Savia/js/jquery.smoothscroll.js?ver=6.7.4" id="smoothscroll-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/themes/Savia/js/jquery.stellar.min.js?ver=6.7.4" id="stellar-js"></script>
+<script type="text/javascript" src="https://c0.wp.com/c/6.7.4/wp-includes/js/hoverIntent.min.js" id="hoverIntent-js"></script>
+<script type="text/javascript" id="utils-js-extra">
+/* <![CDATA[ */
+var userSettings = {"url":"\/","uid":"0","time":"1762683419","secure":"1"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://c0.wp.com/c/6.7.4/wp-includes/js/utils.min.js" id="utils-js"></script>
+<script type="text/javascript" src="https://c0.wp.com/c/6.7.4/wp-includes/js/dist/dom-ready.min.js" id="wp-dom-ready-js"></script>
+<script type="text/javascript" src="https://c0.wp.com/c/6.7.4/wp-includes/js/dist/a11y.min.js" id="wp-a11y-js"></script>
+<script type="text/javascript" src="https://c0.wp.com/c/6.7.4/wp-admin/js/common.min.js" id="common-js"></script>
+<script type="text/javascript" id="anim-script-js-extra">
+/* <![CDATA[ */
+var template_dir_uri = "https:\/\/www.globalsqa.com\/wp-content\/themes\/Savia";
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/themes/Savia/js/anims.js?ver=6.7.4" id="anim-script-js"></script><link rel="stylesheet" href="https://www.globalsqa.com/wp-content/themes/Savia/stylesheets/animations.css">
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/themes/Savia/js/jquery.jqzoom-core.js?ver=6.7.4" id="zooming-js"></script>
+<link rel="https://api.w.org/" href="https://www.globalsqa.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://www.globalsqa.com/wp-json/wp/v2/pages/34707"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.globalsqa.com/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.7.4">
+<link rel="shortlink" href="https://wp.me/P7B4Kk-91N">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.globalsqa.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.globalsqa.com%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.globalsqa.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.globalsqa.com%2F&amp;format=xml">
+<meta name="generator" content="Site Kit by Google 1.158.0">	<style>img#wpstats{display:none}</style>
+				<script>
+			document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+		</script>
+				<style>
+			.no-js img.lazyload {
+				display: none;
+			}
+
+			figure.wp-block-image img.lazyloading {
+				min-width: 150px;
+			}
+
+			.lazyload,
+			.lazyloading {
+				--smush-placeholder-width: 100px;
+				--smush-placeholder-aspect-ratio: 1/1;
+				width: var(--smush-placeholder-width) !important;
+				aspect-ratio: var(--smush-placeholder-aspect-ratio) !important;
+			}
+
+						.lazyload, .lazyloading {
+				opacity: 0;
+			}
+
+			.lazyloaded {
+				opacity: 1;
+				transition: opacity 400ms;
+				transition-delay: 0ms;
+			}
+
+					</style>
+		
+<!-- Google AdSense meta tags added by Site Kit -->
+<meta name="google-adsense-platform-account" content="ca-host-pub-2644536267352236">
+<meta name="google-adsense-platform-domain" content="sitekit.withgoogle.com">
+<!-- End Google AdSense meta tags added by Site Kit -->
+<meta name="generator" content="Elementor 3.18.0; features: e_dom_optimization, e_optimized_assets_loading, e_optimized_css_loading, e_font_icon_svg, additional_custom_breakpoints, block_editor_assets_optimize, e_image_loading_optimization; settings: css_print_method-external, google_font-enabled, font_display-swap">
+<style type="text/css" id="custom-background-css">
+body.custom-background { background-image: url("https://www.globalsqa.com/wp-content/themes/Savia/images/main_bgr.png"); background-position: left top; background-size: auto; background-repeat: repeat; background-attachment: scroll; }
+</style>
+	
+<!-- Google AdSense snippet added by Site Kit -->
+<script type="text/javascript" async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2878895907861435&amp;host=ca-host-pub-2644536267352236" crossorigin="anonymous"></script>
+
+<!-- End Google AdSense snippet added by Site Kit -->
+<style type="text/css" id="animate-plugin-header-css"></style><style id="wpr_lightbox_styles">
+				.lg-backdrop {
+					background-color: rgba(0,0,0,0.6) !important;
+				}
+				.lg-toolbar,
+				.lg-dropdown {
+					background-color: rgba(0,0,0,0.8) !important;
+				}
+				.lg-dropdown:after {
+					border-bottom-color: rgba(0,0,0,0.8) !important;
+				}
+				.lg-sub-html {
+					background-color: rgba(0,0,0,0.8) !important;
+				}
+				.lg-thumb-outer,
+				.lg-progress-bar {
+					background-color: #444444 !important;
+				}
+				.lg-progress {
+					background-color: #a90707 !important;
+				}
+				.lg-icon {
+					color: #efefef !important;
+					font-size: 20px !important;
+				}
+				.lg-icon.lg-toogle-thumb {
+					font-size: 24px !important;
+				}
+				.lg-icon:hover,
+				.lg-dropdown-text:hover {
+					color: #ffffff !important;
+				}
+				.lg-sub-html,
+				.lg-dropdown-text {
+					color: #efefef !important;
+					font-size: 14px !important;
+				}
+				#lg-counter {
+					color: #efefef !important;
+					font-size: 14px !important;
+				}
+				.lg-prev,
+				.lg-next {
+					font-size: 35px !important;
+				}
+
+				/* Defaults */
+				.lg-icon {
+				background-color: transparent !important;
+				}
+
+				#lg-counter {
+				opacity: 0.9;
+				}
+
+				.lg-thumb-outer {
+				padding: 0 10px;
+				}
+
+				.lg-thumb-item {
+				border-radius: 0 !important;
+				border: none !important;
+				opacity: 0.5;
+				}
+
+				.lg-thumb-item.active {
+					opacity: 1;
+				}
+	         </style>	
+	
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-67337609-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-67337609-1');
+</script>
+<!--
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-67337609-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+-->
+<script src="https://www.globalsqa.com/wp-includes/js/wp-emoji-release.min.js?ver=6.7.4" defer=""></script></head>
+
+<body data-rsssl="1" class="home page-template-default page page-id-34707 custom-background elementor-default elementor-kit-34704 elementor-page elementor-page-34707 e--ua-blink e--ua-chrome e--ua-webkit" data-elementor-device-mode="desktop" style="background-image: none;">
+
+  	
+  	
+    
+  <div id="wrapper" class="full_wrapper page_title_bgr responsive">
+  
+	<header id="header" class="has_subheader">
+		
+		
+				<!-- Container -->
+		<div class="full_header">
+			<div class="container">	
+				<div id="subheader" class="row">
+					<div class="sixteen columns">
+						<div class="subheader_inside">
+							
+							
+							<div class="header_search">
+								<form class="search" action="https://www.globalsqa.com/" method="get">
+									<button class="button_search"></button>
+									<input name="s" id="s" type="text" placeholder="Search..." value="">
+								</form>
+							</div>
+													
+						<a target="_blank" href="https://in.pinterest.com/globalsqa/" class="header_soc_pinterest" title="Pinterest">pinterest</a><a target="_blank" href="https://twitter.com/Global_SQA" class="header_soc_twitter" title="Twitter">twitter</a><a target="_blank" href="https://www.linkedin.com/company/globalsqa" class="header_soc_linkedin" title="LinkedIn">linkedin</a><a target="_blank" href="https://plus.google.com/103761557396023531439/posts" class="header_soc_google" title="Google+">google</a><a target="_blank" href="https://facebook.com/globalsqa" class="header_soc_facebook" title="Facebook">facebook</a>						
+							
+							<div class="header_contacts">
+																	<div class="header_mail">contact@globalsqa.com</div>
+									
+															</div>
+						</div>					
+						
+					</div>
+				</div>	
+			</div>	
+		</div>
+				
+		
+		
+	<div class="header_container_holder">	
+		<!-- Container -->
+		<div class="container">
+		
+				
+					
+			<div class=" sixteen columns">
+
+			
+										
+				<div id="logo">
+										<div class="logo_img">
+					<a href="https://www.globalsqa.com/" title="GlobalSQA" rel="home">
+						<img data-src="https://www.globalsqa.com/wp-content/uploads/2015/10/GlobalSQA_logo.png" alt="GlobalSQA" src="https://www.globalsqa.com/wp-content/uploads/2015/10/GlobalSQA_logo.png" class=" lazyloaded" style="--smush-placeholder-width: 240px; --smush-placeholder-aspect-ratio: 240/80;">
+					</a>
+					</div>
+									</div>
+
+				<div id="mobile_menu_toggler"></div>
+				 
+								 
+				 
+				<!-- Main Navigation -->			
+						   
+
+				<div class="dark_menu">	
+				<div id="menu" class="menu-custom-main-menu-container"><ul><li id="menu-item-53896" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-53896"><a href="https://www.globalsqa.com/about/">About</a></li>
+<li id="menu-item-6898" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6898"><a href="https://www.globalsqa.com/cheatsheets/">CheatSheets</a></li>
+<li id="menu-item-7128" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-7128"><a href="https://www.globalsqa.com/free-ebooks/" class="no_border">Free Ebooks<span></span></a>
+<div><ul class="sub-menu">
+	<li id="menu-item-7132" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7132"><a href="https://www.globalsqa.com/free-machine-learning-ebooks/"><span>Free Machine Learning Ebooks</span></a></li>
+	<li id="menu-item-7130" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7130"><a href="https://www.globalsqa.com/free-deep-learning-ebooks/"><span>Free Deep Learning eBooks</span></a></li>
+	<li id="menu-item-7129" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7129"><a href="https://www.globalsqa.com/free-elasticsearch-ebooks/"><span>Free Elasticsearch eBooks</span></a></li>
+	<li id="menu-item-7131" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7131"><a href="https://www.globalsqa.com/free-tensorflow-ebooks/" class="last_submenu_item"><span>Free Tensorflow eBooks</span></a></li>
+</ul></div>
+</li>
+<li id="menu-item-2822" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2822"><a href="https://www.globalsqa.com/testers-hub/" class="no_border">Tester’s Hub<span></span></a>
+<div><ul class="sub-menu">
+	<li id="menu-item-60585" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-60585"><a target="_blank" href="https://qelab.org/test-data-generator"><span>Test Data Generator</span></a></li>
+	<li id="menu-item-2823" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2823"><a href="https://www.globalsqa.com/demo-site/" class="no_border sub_menu_parent"><span>Demo Testing Site<span></span></span></a>
+	<div class="subsub_menu"><ul class="sub-menu">
+		<li id="menu-item-2831" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2831"><a href="https://www.globalsqa.com/demo-site/tooltip/"><span>Tooltip</span></a></li>
+		<li id="menu-item-2834" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2834"><a href="https://www.globalsqa.com/demo-site/alertbox/"><span>AlertBox</span></a></li>
+		<li id="menu-item-2827" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2827"><a href="https://www.globalsqa.com/demo-site/datepicker/"><span>DatePicker</span></a></li>
+		<li id="menu-item-2828" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2828"><a href="https://www.globalsqa.com/demo-site/dialog-boxes/"><span>Dialog Boxes</span></a></li>
+		<li id="menu-item-2832" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2832"><a href="https://www.globalsqa.com/demo-site/progress-bar/"><span>Progress Bar</span></a></li>
+		<li id="menu-item-2829" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2829"><a href="https://www.globalsqa.com/demo-site/draganddrop/"><span>Drag And Drop</span></a></li>
+		<li id="menu-item-2830" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2830"><a href="https://www.globalsqa.com/demo-site/draggableboxes/"><span>Draggable Boxes</span></a></li>
+		<li id="menu-item-2825" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2825"><a href="https://www.globalsqa.com/demo-site/select-dropdown-menu/"><span>DropDown Menu</span></a></li>
+		<li id="menu-item-2826" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2826"><a href="https://www.globalsqa.com/demo-site/toolbar/"><span>Toolbar</span></a></li>
+		<li id="menu-item-2833" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2833"><a href="https://www.globalsqa.com/demo-site/auto-complete/"><span>Auto Complete</span></a></li>
+		<li id="menu-item-2835" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2835"><a href="https://www.globalsqa.com/demo-site/accordion-and-tabs/"><span>Accordion And Tabs</span></a></li>
+		<li id="menu-item-2836" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2836"><a href="https://www.globalsqa.com/demo-site/select-elements/"><span>Select Elements</span></a></li>
+		<li id="menu-item-2999" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2999"><a href="https://www.globalsqa.com/demo-site/frames-and-windows/" class="last_submenu_item"><span>Frames And Windows</span></a></li>
+	</ul></div>
+</li>
+	<li id="menu-item-2824" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2824"><a href="https://www.globalsqa.com/angularjs-protractor-practice-site/" class="no_border sub_menu_parent"><span>AngularJS Protractor Practice Site<span></span></span></a>
+	<div class="subsub_menu"><ul class="sub-menu">
+		<li id="menu-item-2842" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2842"><a href="https://www.globalsqa.com/angularJs-protractor/SearchFilter/"><span>Filters</span></a></li>
+		<li id="menu-item-2841" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2841"><a href="https://www.globalsqa.com/angularJs-protractor/Scrollable"><span>Scrollable</span></a></li>
+		<li id="menu-item-2838" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2838"><a href="https://www.globalsqa.com/angularJs-protractor/Multiform/"><span>Multiform</span></a></li>
+		<li id="menu-item-2844" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2844"><a href="https://www.globalsqa.com/angularJs-protractor/WebTable"><span>WebTable</span></a></li>
+		<li id="menu-item-2840" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2840"><a href="https://globalsqa.com/angularJs-protractor/registration-login-example"><span>Registration Form</span></a></li>
+		<li id="menu-item-2843" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2843"><a href="https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/"><span>Simple Calculator</span></a></li>
+		<li id="menu-item-2845" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2845"><a href="https://www.globalsqa.com/angularJs-protractor/ConsumptionCalculator/"><span>Consumption Calculator</span></a></li>
+		<li id="menu-item-2839" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2839"><a href="https://www.globalsqa.com/angularJs-protractor/BankingProject" class="last_submenu_item"><span>Banking Project</span></a></li>
+	</ul></div>
+</li>
+	<li id="menu-item-2846" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2846"><a href="https://www.globalsqa.com/samplepagetest/"><span>Sample Page Test</span></a></li>
+	<li id="menu-item-3796" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3796"><a href="https://globalsqa.com/flash-testing/website.html" class="last_submenu_item"><span>Flash Website</span></a></li>
+</ul></div>
+</li>
+<li id="menu-item-1561" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1561"><a href="https://www.globalsqa.com/contact-us/">Contact Us</a></li>
+</ul></div>				</div>
+				
+				
+						
+			</div>			
+			
+		</div>
+		
+		
+		
+
+			
+			
+		
+	</div>			
+	
+			
+		<div id="mobile_menu" style="display: none;">	
+		<ul><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-53896"><a href="https://www.globalsqa.com/about/">About</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6898"><a href="https://www.globalsqa.com/cheatsheets/">CheatSheets</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-7128"><a href="https://www.globalsqa.com/free-ebooks/">Free Ebooks<span class="icon chevron-down"></span></a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7132"><a href="https://www.globalsqa.com/free-machine-learning-ebooks/">Free Machine Learning Ebooks</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7130"><a href="https://www.globalsqa.com/free-deep-learning-ebooks/">Free Deep Learning eBooks</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7129"><a href="https://www.globalsqa.com/free-elasticsearch-ebooks/">Free Elasticsearch eBooks</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7131"><a href="https://www.globalsqa.com/free-tensorflow-ebooks/">Free Tensorflow eBooks</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2822"><a href="https://www.globalsqa.com/testers-hub/">Tester’s Hub<span class="icon chevron-down"></span></a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-60585"><a target="_blank" href="https://qelab.org/test-data-generator">Test Data Generator</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2823"><a href="https://www.globalsqa.com/demo-site/">Demo Testing Site<span class="icon chevron-down"></span></a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2831"><a href="https://www.globalsqa.com/demo-site/tooltip/">Tooltip</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2834"><a href="https://www.globalsqa.com/demo-site/alertbox/">AlertBox</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2827"><a href="https://www.globalsqa.com/demo-site/datepicker/">DatePicker</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2828"><a href="https://www.globalsqa.com/demo-site/dialog-boxes/">Dialog Boxes</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2832"><a href="https://www.globalsqa.com/demo-site/progress-bar/">Progress Bar</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2829"><a href="https://www.globalsqa.com/demo-site/draganddrop/">Drag And Drop</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2830"><a href="https://www.globalsqa.com/demo-site/draggableboxes/">Draggable Boxes</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2825"><a href="https://www.globalsqa.com/demo-site/select-dropdown-menu/">DropDown Menu</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2826"><a href="https://www.globalsqa.com/demo-site/toolbar/">Toolbar</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2833"><a href="https://www.globalsqa.com/demo-site/auto-complete/">Auto Complete</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2835"><a href="https://www.globalsqa.com/demo-site/accordion-and-tabs/">Accordion And Tabs</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2836"><a href="https://www.globalsqa.com/demo-site/select-elements/">Select Elements</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2999"><a href="https://www.globalsqa.com/demo-site/frames-and-windows/">Frames And Windows</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2824"><a href="https://www.globalsqa.com/angularjs-protractor-practice-site/">AngularJS Protractor Practice Site<span class="icon chevron-down"></span></a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2842"><a href="https://www.globalsqa.com/angularJs-protractor/SearchFilter/">Filters</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2841"><a href="https://www.globalsqa.com/angularJs-protractor/Scrollable">Scrollable</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2838"><a href="https://www.globalsqa.com/angularJs-protractor/Multiform/">Multiform</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2844"><a href="https://www.globalsqa.com/angularJs-protractor/WebTable">WebTable</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2840"><a href="https://globalsqa.com/angularJs-protractor/registration-login-example">Registration Form</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2843"><a href="https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/">Simple Calculator</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2845"><a href="https://www.globalsqa.com/angularJs-protractor/ConsumptionCalculator/">Consumption Calculator</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2839"><a href="https://www.globalsqa.com/angularJs-protractor/BankingProject">Banking Project</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2846"><a href="https://www.globalsqa.com/samplepagetest/">Sample Page Test</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3796"><a href="https://globalsqa.com/flash-testing/website.html">Flash Website</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1561"><a href="https://www.globalsqa.com/contact-us/">Contact Us</a></li>
+</ul>		</div>
+	
+	</header>
+
+<div class="content_bgr" style="margin-top: 113px;">
+
+		
+
+
+
+	<!-- Post -->
+	<div class="post-34707 page type-page status-publish hentry" id="post-34707">
+
+		
+				
+						<div data-elementor-type="wp-page" data-elementor-id="34707" class="elementor elementor-34707">
+									<section class="elementor-section elementor-top-section elementor-element elementor-element-641856210 elementor-section-height-full elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-items-middle wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="641856210" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-4a37171d" data-id="4a37171d" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-31823d80 wpr-fancy-text-slide wpr-advanced-text-style-animated wpr-animated-text-infinite-yes elementor-widget elementor-widget-wpr-advanced-text" data-id="31823d80" data-element_type="widget" data-settings="{&quot;anim_loop&quot;:&quot;yes&quot;}" data-widget_type="wpr-advanced-text.default">
+				<div class="elementor-widget-container">
+			
+		<h4 class="wpr-advanced-text">
+
+			<a href="https://globalsqa.com">		
+							<span class="wpr-advanced-text-preffix">Unleash Business Potential Through<br></span>
+			
+		<span class="wpr-anim-text wpr-anim-text-type-slide" data-anim-duration="1000,2000" data-anim-loop="yes">
+			<span class="wpr-anim-text-inner">
+									<b class="wpr-anim-text-visible">AI</b>
+									<b class="wpr-anim-text-hidden">Automation</b>
+									<b class="wpr-anim-text-hidden">Monitoring</b>
+									<b class="wpr-anim-text-hidden">Consultation</b>
+									<b class="wpr-anim-text-hidden">Optimization</b>
+							</span>
+					</span>
+
+		</a>		
+		</h4>
+		
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-61882fc elementor-widget elementor-widget-text-editor" data-id="61882fc" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.18.0 - 04-12-2023 */
+.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:#69727d;color:#fff}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap{color:#69727d;border:3px solid;background-color:transparent}.elementor-widget-text-editor:not(.elementor-drop-cap-view-default) .elementor-drop-cap{margin-top:8px}.elementor-widget-text-editor:not(.elementor-drop-cap-view-default) .elementor-drop-cap-letter{width:1em;height:1em}.elementor-widget-text-editor .elementor-drop-cap{float:left;text-align:center;line-height:1;font-size:50px}.elementor-widget-text-editor .elementor-drop-cap-letter{display:inline-block}</style>				<p>Empower your journey with seamless solutions! Get expert assistance in AI, Automation, Monitoring, Consultation, and Optimization. Elevate your experience with tailored support tailored to your needs</p>						</div>
+				</div>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-b1705d9 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no animated shake" data-id="b1705d9" data-element_type="section" data-settings="{&quot;animation_delay&quot;:200,&quot;animation&quot;:&quot;shake&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-3d6c8e0f" data-id="3d6c8e0f" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-c08fd24 wpr-button-icon-style-inline wpr-button-icon-position-right elementor-widget elementor-widget-wpr-button" data-id="c08fd24" data-element_type="widget" data-widget_type="wpr-button.default">
+				<div class="elementor-widget-container">
+				
+			
+		
+		<div class="wpr-button-wrap elementor-clearfix">
+		<a class="wpr-button wpr-button-effect wpr-button-none" data-text="Go" href="https://www.globalsqa.com/contact-us/">
+			
+			<span class="wpr-button-content">
+									<span class="wpr-button-text">Contact Us</span>
+								
+									<span class="wpr-button-icon"><svg class="e-font-icon-svg e-fas-angle-right" viewBox="0 0 256 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.3 273l-136 136c-9.4 9.4-24.6 9.4-33.9 0l-22.6-22.6c-9.4-9.4-9.4-24.6 0-33.9l96.4-96.4-96.4-96.4c-9.4-9.4-9.4-24.6 0-33.9L54.3 103c9.4-9.4 24.6-9.4 33.9 0l136 136c9.5 9.4 9.5 24.6.1 34z"></path></svg></span>
+							</span>
+		</a>
+
+				</div>
+	
+	
+			</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-57b35abc elementor-hidden-mobile" data-id="57b35abc" data-element_type="column">
+			<div class="elementor-widget-wrap">
+									</div>
+		</div>
+							</div>
+		</section>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-7c6f8aa8 elementor-hidden-tablet elementor-hidden-mobile" data-id="7c6f8aa8" data-element_type="column">
+			<div class="elementor-widget-wrap">
+									</div>
+		</div>
+							</div>
+		</section>
+		<div class="elementor-element elementor-element-d89d8a2 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="d89d8a2" data-element_type="container" data-settings="{&quot;content_width&quot;:&quot;boxed&quot;}" data-core-v316-plus="true">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-4bb72e4 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4bb72e4" data-element_type="container" data-settings="{&quot;content_width&quot;:&quot;full&quot;}">
+		<div class="elementor-element elementor-element-6bbeec8 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="6bbeec8" data-element_type="container" data-settings="{&quot;content_width&quot;:&quot;boxed&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-d34c869 wpr-dual-heading-icon-top elementor-widget elementor-widget-wpr-dual-color-heading" data-id="d34c869" data-element_type="widget" data-widget_type="wpr-dual-color-heading.default">
+				<div class="elementor-widget-container">
+						<div class="wpr-dual-heading-wrap">
+				<div class="wpr-dual-title-wrap">
+					<h2 class="wpr-dual-title">
+											<span class="first">Automate, Analyze, Achieve</span>
+										
+										</h2>
+				</div>
+				
+									<div class="wpr-dual-heading-description">Your trusted partner in AI, Automation, and Process Optimization</div>
+				
+									<div class="wpr-dual-heading-icon-wrap">
+						<svg aria-hidden="true" class="e-font-icon-svg e-fab-servicestack" viewBox="0 0 496 512" xmlns="http://www.w3.org/2000/svg"><path d="M88 216c81.7 10.2 273.7 102.3 304 232H0c99.5-8.1 184.5-137 88-232zm32-152c32.3 35.6 47.7 83.9 46.4 133.6C249.3 231.3 373.7 321.3 400 448h96C455.3 231.9 222.8 79.5 120 64z"></path></svg>					</div>
+				
+			</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-6daf9a7 elementor-widget elementor-widget-text-editor" data-id="6daf9a7" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<p>Our team of experts helps you navigate the complexities of AI, identify automation opportunities, and deliver custom solutions that drive real results.</p>						</div>
+				</div>
+				<div class="elementor-element elementor-element-ea33331 elementor-widget elementor-widget-image" data-id="ea33331" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.18.0 - 04-12-2023 */
+.elementor-widget-image{text-align:center}.elementor-widget-image a{display:inline-block}.elementor-widget-image a img[src$=".svg"]{width:48px}.elementor-widget-image img{vertical-align:middle;display:inline-block}</style>												<img fetchpriority="high" decoding="async" data-attachment-id="50980" data-permalink="https://www.globalsqa.com/home/consulting/" data-orig-file="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?fit=778%2C791&amp;ssl=1" data-orig-size="778,791" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="Consulting" data-image-description="" data-image-caption="" data-medium-file="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?fit=295%2C300&amp;ssl=1" data-large-file="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?fit=778%2C791&amp;ssl=1" width="768" height="781" src="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?fit=768%2C781&amp;ssl=1" class="attachment-medium_large size-medium_large wp-image-50980" alt="" srcset="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?w=778&amp;ssl=1 778w, https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?resize=295%2C300&amp;ssl=1 295w, https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?resize=768%2C781&amp;ssl=1 768w, https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2024/05/Consulting-e1714922652888.png?resize=60%2C60&amp;ssl=1 60w" sizes="(max-width: 768px) 100vw, 768px">															</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-8f534cf e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="8f534cf" data-element_type="container" data-settings="{&quot;content_width&quot;:&quot;full&quot;}">
+				<div class="elementor-element elementor-element-4faae86 wpr-feature-list-left wpr-feature-list-square wpr-feature-list-line-yes elementor-widget elementor-widget-wpr-feature-list" data-id="4faae86" data-element_type="widget" data-widget_type="wpr-feature-list.default">
+				<div class="elementor-widget-container">
+			<div class="wpr-feature-list-wrap"><ul class="wpr-feature-list"><li class="wpr-feature-list-item elementor-repeater-item-9421d4c"><div class="wpr-feature-list-icon-wrap"><span class="wpr-feature-list-line" style="height: 114px;"></span><div class="wpr-feature-list-icon-inner-wrap"><svg aria-hidden="true" class="e-font-icon-svg e-fas-brain" viewBox="0 0 576 512" xmlns="http://www.w3.org/2000/svg"><path d="M208 0c-29.9 0-54.7 20.5-61.8 48.2-.8 0-1.4-.2-2.2-.2-35.3 0-64 28.7-64 64 0 4.8.6 9.5 1.7 14C52.5 138 32 166.6 32 200c0 12.6 3.2 24.3 8.3 34.9C16.3 248.7 0 274.3 0 304c0 33.3 20.4 61.9 49.4 73.9-.9 4.6-1.4 9.3-1.4 14.1 0 39.8 32.2 72 72 72 4.1 0 8.1-.5 12-1.2 9.6 28.5 36.2 49.2 68 49.2 39.8 0 72-32.2 72-72V64c0-35.3-28.7-64-64-64zm368 304c0-29.7-16.3-55.3-40.3-69.1 5.2-10.6 8.3-22.3 8.3-34.9 0-33.4-20.5-62-49.7-74 1-4.5 1.7-9.2 1.7-14 0-35.3-28.7-64-64-64-.8 0-1.5.2-2.2.2C422.7 20.5 397.9 0 368 0c-35.3 0-64 28.6-64 64v376c0 39.8 32.2 72 72 72 31.8 0 58.4-20.7 68-49.2 3.9.7 7.9 1.2 12 1.2 39.8 0 72-32.2 72-72 0-4.8-.5-9.5-1.4-14.1 29-12 49.4-40.6 49.4-73.9z"></path></svg></div></div><div class="wpr-feature-list-content-wrap"><h2 class="wpr-feature-list-title"><a class="wpr-feature-list-url" target="_blank" rel="nofollow">AI-Powered Software Development</a></h2><p class="wpr-feature-list-description">Develop AI-powered solutions to streamline workflows, predict maintenance needs, and improve overall operational efficiency.</p></div></li><li class="wpr-feature-list-item elementor-repeater-item-f817e04"><div class="wpr-feature-list-icon-wrap"><span class="wpr-feature-list-line" style="height: 114px;"></span><div class="wpr-feature-list-icon-inner-wrap"><svg aria-hidden="true" class="e-font-icon-svg e-fas-hands-helping" viewBox="0 0 640 512" xmlns="http://www.w3.org/2000/svg"><path d="M488 192H336v56c0 39.7-32.3 72-72 72s-72-32.3-72-72V126.4l-64.9 39C107.8 176.9 96 197.8 96 220.2v47.3l-80 46.2C.7 322.5-4.6 342.1 4.3 357.4l80 138.6c8.8 15.3 28.4 20.5 43.7 11.7L231.4 448H368c35.3 0 64-28.7 64-64h16c17.7 0 32-14.3 32-32v-64h8c13.3 0 24-10.7 24-24v-48c0-13.3-10.7-24-24-24zm147.7-37.4L555.7 16C546.9.7 527.3-4.5 512 4.3L408.6 64H306.4c-12 0-23.7 3.4-33.9 9.7L239 94.6c-9.4 5.8-15 16.1-15 27.1V248c0 22.1 17.9 40 40 40s40-17.9 40-40v-88h184c30.9 0 56 25.1 56 56v28.5l80-46.2c15.3-8.9 20.5-28.4 11.7-43.7z"></path></svg></div></div><div class="wpr-feature-list-content-wrap"><h2 class="wpr-feature-list-title"><a class="wpr-feature-list-url" target="_blank" rel="nofollow">Process Automation &amp; Optimization</a></h2><p class="wpr-feature-list-description">We identify areas for automation and implement solutions that improve efficiency and reduce costs.</p></div></li><li class="wpr-feature-list-item elementor-repeater-item-380ac0a"><div class="wpr-feature-list-icon-wrap"><span class="wpr-feature-list-line" style="height: 114px;"></span><div class="wpr-feature-list-icon-inner-wrap"><svg aria-hidden="true" class="e-font-icon-svg e-fas-project-diagram" viewBox="0 0 640 512" xmlns="http://www.w3.org/2000/svg"><path d="M384 320H256c-17.67 0-32 14.33-32 32v128c0 17.67 14.33 32 32 32h128c17.67 0 32-14.33 32-32V352c0-17.67-14.33-32-32-32zM192 32c0-17.67-14.33-32-32-32H32C14.33 0 0 14.33 0 32v128c0 17.67 14.33 32 32 32h95.72l73.16 128.04C211.98 300.98 232.4 288 256 288h.28L192 175.51V128h224V64H192V32zM608 0H480c-17.67 0-32 14.33-32 32v128c0 17.67 14.33 32 32 32h128c17.67 0 32-14.33 32-32V32c0-17.67-14.33-32-32-32z"></path></svg></div></div><div class="wpr-feature-list-content-wrap"><h2 class="wpr-feature-list-title"><a class="wpr-feature-list-url" target="_blank" rel="nofollow">End-to-End Project Management</a></h2><p class="wpr-feature-list-description">We manage your projects from ideation to implementation, ensuring success every step of the way.</p></div></li><li class="wpr-feature-list-item elementor-repeater-item-c025900"><div class="wpr-feature-list-icon-wrap"><span class="wpr-feature-list-line" style="height: 114px;"></span><div class="wpr-feature-list-icon-inner-wrap"><svg aria-hidden="true" class="e-font-icon-svg e-fas-shipping-fast" viewBox="0 0 640 512" xmlns="http://www.w3.org/2000/svg"><path d="M624 352h-16V243.9c0-12.7-5.1-24.9-14.1-33.9L494 110.1c-9-9-21.2-14.1-33.9-14.1H416V48c0-26.5-21.5-48-48-48H112C85.5 0 64 21.5 64 48v48H8c-4.4 0-8 3.6-8 8v16c0 4.4 3.6 8 8 8h272c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8H40c-4.4 0-8 3.6-8 8v16c0 4.4 3.6 8 8 8h208c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8H8c-4.4 0-8 3.6-8 8v16c0 4.4 3.6 8 8 8h208c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8H64v128c0 53 43 96 96 96s96-43 96-96h128c0 53 43 96 96 96s96-43 96-96h48c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16zM160 464c-26.5 0-48-21.5-48-48s21.5-48 48-48 48 21.5 48 48-21.5 48-48 48zm320 0c-26.5 0-48-21.5-48-48s21.5-48 48-48 48 21.5 48 48-21.5 48-48 48zm80-208H416V144h44.1l99.9 99.9V256z"></path></svg></div></div><div class="wpr-feature-list-content-wrap"><h2 class="wpr-feature-list-title"><a class="wpr-feature-list-url" target="_blank" rel="nofollow">Accelerated Development &amp; Quality Assurance</a></h2><p class="wpr-feature-list-description">Help you reduce time-to-market and ensure your software products meet best practices and quality standards.</p></div></li><li class="wpr-feature-list-item elementor-repeater-item-a926686"><div class="wpr-feature-list-icon-wrap"><span class="wpr-feature-list-line" style="height: 114px;"></span><div class="wpr-feature-list-icon-inner-wrap"><i aria-hidden="true" class="fas fa-star"></i></div></div><div class="wpr-feature-list-content-wrap"><h2 class="wpr-feature-list-title"><a class="wpr-feature-list-url" target="_blank" rel="nofollow">Data Analytics &amp; AI Consulting</a></h2><p class="wpr-feature-list-description">Unlock the hidden potential of your data with our data analysis expertise and AI consulting services</p></div></li><li class="wpr-feature-list-item elementor-repeater-item-1f182d2"><div class="wpr-feature-list-icon-wrap"><span class="wpr-feature-list-line"></span><div class="wpr-feature-list-icon-inner-wrap"><svg aria-hidden="true" class="e-font-icon-svg e-far-lightbulb" viewBox="0 0 352 512" xmlns="http://www.w3.org/2000/svg"><path d="M176 80c-52.94 0-96 43.06-96 96 0 8.84 7.16 16 16 16s16-7.16 16-16c0-35.3 28.72-64 64-64 8.84 0 16-7.16 16-16s-7.16-16-16-16zM96.06 459.17c0 3.15.93 6.22 2.68 8.84l24.51 36.84c2.97 4.46 7.97 7.14 13.32 7.14h78.85c5.36 0 10.36-2.68 13.32-7.14l24.51-36.84c1.74-2.62 2.67-5.7 2.68-8.84l.05-43.18H96.02l.04 43.18zM176 0C73.72 0 0 82.97 0 176c0 44.37 16.45 84.85 43.56 115.78 16.64 18.99 42.74 58.8 52.42 92.16v.06h48v-.12c-.01-4.77-.72-9.51-2.15-14.07-5.59-17.81-22.82-64.77-62.17-109.67-20.54-23.43-31.52-53.15-31.61-84.14-.2-73.64 59.67-128 127.95-128 70.58 0 128 57.42 128 128 0 30.97-11.24 60.85-31.65 84.14-39.11 44.61-56.42 91.47-62.1 109.46a47.507 47.507 0 0 0-2.22 14.3v.1h48v-.05c9.68-33.37 35.78-73.18 52.42-92.16C335.55 260.85 352 220.37 352 176 352 78.8 273.2 0 176 0z"></path></svg></div></div><div class="wpr-feature-list-content-wrap"><h2 class="wpr-feature-list-title"><a class="wpr-feature-list-url" target="_blank" rel="nofollow">Empowering the Community</a></h2><p class="wpr-feature-list-description">We believe in fostering the future by offering free resources that empower learners of all levels.</p></div></li></ul></div>		</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-466f262 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="466f262" data-element_type="container" data-settings="{&quot;content_width&quot;:&quot;boxed&quot;}" data-core-v316-plus="true">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-f72d502 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="f72d502" data-element_type="container" data-settings="{&quot;content_width&quot;:&quot;full&quot;}">
+				<div class="elementor-element elementor-element-45748cc elementor-widget elementor-widget-shortcode" data-id="45748cc" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><!-- Container Row --><div class="container animationStart ">
+		<div class="row  no_margin ">
+			<div class="sixteen columns">
+			
+			</div>			
+    	</div>
+	</div>
+	<!-- Container Row :: END -->
+	<div class="clients_section">	
+			<div class="five columns client_info_intro alpha">
+				<h1>Partners &amp; Clients</h1>
+				<h2>Our Happy Clients</h2>
+				 Empowering Success Together: Elevating Partnerships through Cutting-Edge Technologies, Industry Standards, and Best Practices for Superior Application Solutions.
+			</div>
+			<div class="ten columns client_info_holder animationStart omega">				
+				
+			</div>
+			<div class="clear"></div>
+		</div> </div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-2097a10 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="2097a10" data-element_type="container" data-settings="{&quot;content_width&quot;:&quot;full&quot;}">
+				<div class="elementor-element elementor-element-bf8d557 elementor-widget elementor-widget-shortcode" data-id="bf8d557" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><!-- Container Row --><div class="container animationStart ">
+		<div class="row   ">
+			<div class="sixteen columns">
+			<div class="clients_section">	
+			<div class="five columns client_info_intro alpha">
+				<h1></h1>
+				<h2></h2>
+				
+			</div>
+			<div class="ten columns client_info_holder animationStart omega">				
+				
+<div class="three columns client_info">
+			<a href="" target="_blank" class="tooltipsy" original-title=""><img data-recalc-dims="1" decoding="async" data-src="https://i0.wp.com/globalsqa.com//wp-content/uploads/2013/12/logo-3.png?w=940" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+		  </div> <div class="three columns client_info">
+			<a href="" target="_blank" class="tooltipsy" original-title=""><img data-recalc-dims="1" decoding="async" data-src="https://i0.wp.com/globalsqa.com//wp-content/uploads/2013/12/basck-logo.png?w=940" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+		  </div> <div class="three columns client_info">
+			<a href="" target="_blank" class="tooltipsy" original-title="Company #3"><img data-recalc-dims="1" decoding="async" data-src="https://i0.wp.com/globalsqa.com//wp-content/uploads/2013/12/logo-1.png?w=940" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+		  </div> <div class="three columns client_info">
+			<a href="" target="_blank" class="tooltipsy" original-title="Company #4"><img data-recalc-dims="1" decoding="async" data-src="https://i0.wp.com/globalsqa.com//wp-content/uploads/2013/12/client5.jpg?w=940" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+		  </div> <div class="three columns client_info">
+			<a href="" target="_blank" class="tooltipsy" original-title="Company #5"><img data-recalc-dims="1" decoding="async" data-src="https://i0.wp.com/globalsqa.com//wp-content/uploads/2013/12/client6.jpg?w=940" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+		  </div> <div class="three columns client_info">
+			<a href="" target="_blank" class="tooltipsy" original-title="Company #6"><img data-recalc-dims="1" decoding="async" data-src="https://i0.wp.com/globalsqa.com//wp-content/uploads/2013/12/client7.jpg?w=940" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+		  </div> <div class="three columns client_info">
+			<a href="" target="_blank" class="tooltipsy" original-title="Company #7"><img data-recalc-dims="1" decoding="async" data-src="https://i0.wp.com/globalsqa.com//wp-content/uploads/2013/12/client8.jpg?w=940" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+		  </div> <div class="three columns client_info">
+			<a href="" target="_blank" class="tooltipsy" original-title="Company #8"><img data-recalc-dims="1" decoding="async" data-src="https://i0.wp.com/globalsqa.com//wp-content/uploads/2013/12/client9.jpg?w=940" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+		  </div> <div class="three columns client_info">
+			<a href="" target="_blank" class="tooltipsy" original-title="Company #9"><img data-recalc-dims="1" decoding="async" data-src="https://i0.wp.com/globalsqa.com//wp-content/uploads/2013/12/client4.jpg?w=940" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+		  </div> 
+			</div>
+			<div class="clear"></div>
+		</div> 
+			</div>			
+    	</div>
+	</div>
+	<!-- Container Row :: END -->
+	</div>
+				</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-666cd6f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="666cd6f" data-element_type="container" data-settings="{&quot;content_width&quot;:&quot;full&quot;}" data-core-v316-plus="true">
+				<div class="elementor-element elementor-element-0dba7af wpr-ticker-heading-position-left wpr-ticker-heading-icon-position-right wpr-ticker-heading-triangle-top wpr-ticker-slider-columns-4 wpr-ticker-slider-columns--tablet3 wpr-ticker-slider-columns--mobile1 wpr-ticker-slides-to-scroll-1 wpr-ticker-arrow-style-horizontal wpr-ticker-arrow-position-right wpr-ticker-effect-hr-slide wpr-ticker-gradient-type-right elementor-widget elementor-widget-wpr-content-ticker" data-id="0dba7af" data-element_type="widget" data-settings="{&quot;slider_amount&quot;:4,&quot;slider_amount_tablet&quot;:3,&quot;slider_amount_mobile&quot;:1,&quot;slides_to_scroll&quot;:1,&quot;slider_autoplay&quot;:&quot;yes&quot;,&quot;slider_autoplay_duration&quot;:3,&quot;slider_loop&quot;:&quot;yes&quot;}" data-widget_type="wpr-content-ticker.default">
+				<div class="elementor-widget-container">
+			
+		<!-- Content Ticker Slider -->
+		<div class="wpr-content-ticker">
+
+			
+		<div class="wpr-ticker-heading">
+			<span class="wpr-ticker-heading-text">Latest Post</span>
+			<span class="wpr-ticker-heading-icon">
+					
+				<svg class="e-font-icon-svg e-far-star" viewBox="0 0 576 512" xmlns="http://www.w3.org/2000/svg"><path d="M528.1 171.5L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6zM388.6 312.3l23.7 138.4L288 385.4l-124.3 65.3 23.7-138.4-100.6-98 139-20.2 62.2-126 62.2 126 139 20.2-100.6 98z"></path></svg>							</span>
+		</div>
+
+		
+			<div class="wpr-content-ticker-inner">
+				
+				
+		<div class="wpr-ticker-slider wpr-ticker-gradient slick-initialized slick-slider" dir="ltr" data-slick="{&quot;rtl&quot;:false,&quot;infinite&quot;:true,&quot;speed&quot;:1000,&quot;autoplay&quot;:true,&quot;autoplaySpeed&quot;:3000,&quot;pauseOnHover&quot;:&quot;yes&quot;,&quot;arrows&quot;:true,&quot;prevArrow&quot;:&quot;&lt;div class=\&quot;wpr-ticker-prev-arrow wpr-ticker-arrow\&quot;&gt;&lt;i class=\&quot;fas fa-angle-left\&quot;&gt;&lt;\/i&gt;&lt;\/div&gt;&quot;,&quot;nextArrow&quot;:&quot;&lt;div class=\&quot;wpr-ticker-next-arrow wpr-ticker-arrow\&quot;&gt;&lt;i class=\&quot;fas fa-angle-left\&quot;&gt;&lt;\/i&gt;&lt;\/div&gt;&quot;}" data-slide-effect="hr-slide"><div class="slick-list draggable"><div class="slick-track" style="opacity: 1; width: 8352px; transform: translate3d(-4176px, 0px, 0px); transition: transform 1000ms;"><div class="slick-slide slick-cloned" data-slick-index="-4" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/merge-sort/" tabindex="-1">Merge Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="-3" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/lexiographic-sort/" tabindex="-1">Lexiographic Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="-2" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/bubble-sort/" tabindex="-1">Bubble Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="-1" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/insertion-sort/" tabindex="-1">Insertion Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide" data-slick-index="0" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+									<div class="wpr-ticker-image">
+						
+						<a href="https://www.globalsqa.com/from-inquiry-to-offer-automate-your-sydney-buyer-journey/" tabindex="-1"><img decoding="async" data-src="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2025/08/copertina-60733.png?fit=1024%2C1024&amp;ssl=1" alt="From Inquiry to Offer: Automate Your Sydney Buyer Journey" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+					</div>
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/from-inquiry-to-offer-automate-your-sydney-buyer-journey/" tabindex="-1">From Inquiry to Offer: Automate Your Sydney Buyer Journey</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide" data-slick-index="1" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+									<div class="wpr-ticker-image">
+						
+						<a href="https://www.globalsqa.com/automated-buyer-alerts-for-sydney-real-estate-success/" tabindex="-1"><img decoding="async" data-src="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2025/07/copertina-60729.png?fit=1024%2C1024&amp;ssl=1" alt="Automated Buyer Alerts for Sydney Real Estate Success" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+					</div>
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/automated-buyer-alerts-for-sydney-real-estate-success/" tabindex="-1">Automated Buyer Alerts for Sydney Real Estate Success</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide" data-slick-index="2" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/key-reasons-why-testing-your-apps-across-cross-platforms-is-important/" tabindex="-1">Key Reasons Why Testing Your Apps Across Cross-Platforms Is Important!</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide" data-slick-index="3" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+									<div class="wpr-ticker-image">
+						
+						<a href="https://www.globalsqa.com/free-elasticsearch-ebooks/" tabindex="-1"><img decoding="async" data-src="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2020/06/e-books2.jpg?fit=900%2C343&amp;ssl=1" alt="Free Elasticsearch eBooks" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+					</div>
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/free-elasticsearch-ebooks/" tabindex="-1">Free Elasticsearch eBooks</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide" data-slick-index="4" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+									<div class="wpr-ticker-image">
+						
+						<a href="https://www.globalsqa.com/free-deep-learning-ebooks/" tabindex="-1"><img decoding="async" data-src="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2020/06/e-books2.jpg?fit=900%2C343&amp;ssl=1" alt="Free Deep Learning eBooks" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+					</div>
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/free-deep-learning-ebooks/" tabindex="-1">Free Deep Learning eBooks</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide" data-slick-index="5" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/shell-sort/" tabindex="-1">Shell Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide" data-slick-index="6" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/merge-sort/" tabindex="-1">Merge Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide" data-slick-index="7" aria-hidden="true" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/lexiographic-sort/" tabindex="0">Lexiographic Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-current slick-active" data-slick-index="8" aria-hidden="false" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/bubble-sort/" tabindex="0">Bubble Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-active" data-slick-index="9" aria-hidden="false" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/insertion-sort/" tabindex="0">Insertion Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned slick-active" data-slick-index="10" id="" aria-hidden="false" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+									<div class="wpr-ticker-image">
+						
+						<a href="https://www.globalsqa.com/from-inquiry-to-offer-automate-your-sydney-buyer-journey/" tabindex="0"><img decoding="async" data-src="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2025/08/copertina-60733.png?fit=1024%2C1024&amp;ssl=1" alt="From Inquiry to Offer: Automate Your Sydney Buyer Journey" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+					</div>
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/from-inquiry-to-offer-automate-your-sydney-buyer-journey/" tabindex="0">From Inquiry to Offer: Automate Your Sydney Buyer Journey</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned slick-active" data-slick-index="11" id="" aria-hidden="false" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+									<div class="wpr-ticker-image">
+						
+						<a href="https://www.globalsqa.com/automated-buyer-alerts-for-sydney-real-estate-success/" tabindex="-1"><img decoding="async" data-src="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2025/07/copertina-60729.png?fit=1024%2C1024&amp;ssl=1" alt="Automated Buyer Alerts for Sydney Real Estate Success" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+					</div>
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/automated-buyer-alerts-for-sydney-real-estate-success/" tabindex="-1">Automated Buyer Alerts for Sydney Real Estate Success</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="12" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/key-reasons-why-testing-your-apps-across-cross-platforms-is-important/" tabindex="-1">Key Reasons Why Testing Your Apps Across Cross-Platforms Is Important!</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="13" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+									<div class="wpr-ticker-image">
+						
+						<a href="https://www.globalsqa.com/free-elasticsearch-ebooks/" tabindex="-1"><img decoding="async" data-src="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2020/06/e-books2.jpg?fit=900%2C343&amp;ssl=1" alt="Free Elasticsearch eBooks" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+					</div>
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/free-elasticsearch-ebooks/" tabindex="-1">Free Elasticsearch eBooks</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="14" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+									<div class="wpr-ticker-image">
+						
+						<a href="https://www.globalsqa.com/free-deep-learning-ebooks/" tabindex="-1"><img decoding="async" data-src="https://i0.wp.com/www.globalsqa.com/wp-content/uploads/2020/06/e-books2.jpg?fit=900%2C343&amp;ssl=1" alt="Free Deep Learning eBooks" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></a>
+					</div>
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/free-deep-learning-ebooks/" tabindex="-1">Free Deep Learning eBooks</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="15" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/shell-sort/" tabindex="-1">Shell Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="16" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/merge-sort/" tabindex="-1">Merge Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="17" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/lexiographic-sort/" tabindex="-1">Lexiographic Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="18" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/bubble-sort/" tabindex="-1">Bubble Sort</a>					</div>
+				</h3>
+
+			</div></div></div><div class="slick-slide slick-cloned" data-slick-index="19" id="" aria-hidden="true" tabindex="-1" style="width: 318px;"><div><div class="wpr-ticker-item" style="width: 100%; display: inline-block;">
+
+				
+				
+				<h3 class="wpr-ticker-title">
+					<div class="wpr-ticker-title-inner">
+					<a href="https://www.globalsqa.com/insertion-sort/" tabindex="-1">Insertion Sort</a>					</div>
+				</h3>
+
+			</div></div></div></div></div></div>
+
+		<div class="wpr-ticker-slider-controls"><div class="wpr-ticker-prev-arrow wpr-ticker-arrow slick-arrow" style=""><i class="fas fa-angle-left"></i></div><div class="wpr-ticker-next-arrow wpr-ticker-arrow slick-arrow" style=""><i class="fas fa-angle-left"></i></div></div>
+
+						
+			</div>
+
+		</div>
+
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-fcb2b1c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="fcb2b1c" data-element_type="container" data-settings="{&quot;content_width&quot;:&quot;full&quot;}" data-core-v316-plus="true">
+				<div class="elementor-element elementor-element-c9bbaf4 elementor-widget elementor-widget-shortcode" data-id="c9bbaf4" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><!-- Container Row --><div data-stellar-background-ratio="0.5" class="full_container parallax_bgr no_padding no_border_container lazyload" style="background-image: inherit; background-position: 0% 1222.71px; background-repeat: inherit; background-origin: inherit; background-clip: inherit; background-color: inherit; background-attachment: fixed; background-size: cover;" data-bg="url(https://globalsqa.com//wp-content/uploads/2014/03/poly_bgr_blue.jpg) center center no-repeat"><div class="container animationStart ">
+		<div class="row  no_margin dark_container_white_text">
+			<div class="sixteen columns">
+			
+	<div class="text_box no_mar box_no_bgr">
+					<a href="https://globalsqa.com/contact-us" class="button button_pale tiny_button"><i class="fa fa- "></i>Contact Us</a>
+					<h2>Empower Your Business with AI &amp; Automation</h2>
+					<p>Work faster, achieve more, and stay ahead of the curve. Our solutions can help you transform your business for success.</p>
+				</div>
+
+			</div>			
+    	</div>
+	</div>
+	</div><!-- Container Row :: END -->
+	</div>
+				</div>
+				</div>
+				</div>
+							</div>
+								
+		
+	</div>
+	<!-- Post :: END -->	
+</div>
+
+	
+
+	<!-- Footer -->
+	<div id="footer" class="footer_light">
+		<div class="container">	
+			<div class="row">
+			  <div class="four columns">
+							
+					<h3 class="widgettitle">Footer Widget Area 1</h3>
+					<p><a href="https://www.globalsqa.com/wp-admin/widgets.php">Assign a widget to this area now.</a></p>	
+					
+			  </div>
+
+			  <div class="four columns">
+									<h3 class="widgettitle">Footer Widget Area 2</h3>
+					<p><a href="https://www.globalsqa.com/wp-admin/widgets.php">Assign a widget to this area now.</a></p>					
+					
+			  </div>
+
+			  <div class="four columns">
+									<h3 class="widgettitle">Footer Widget Area 3</h3>
+					<p><a href="https://www.globalsqa.com/wp-admin/widgets.php">Assign a widget to this area now.</a></p>					
+					
+			  </div>
+
+			  <div class="four columns">
+									<h3 class="widgettitle">Footer Widget Area 4</h3>
+					<p><a href="https://www.globalsqa.com/wp-admin/widgets.php">Assign a widget to this area now.</a></p>					
+						
+			  </div> 
+		    </div> 
+			<div class="clear"></div>
+		</div>
+		
+		<div class="footer_btm">
+			<div class="container">
+				<div class="row">
+					<div class="sixteen columns">
+						<div class="footer_btm_inner">
+						
+						<a target="_blank" href="https://in.pinterest.com/globalsqa/" class="icon_pinterest" title="">pinterest</a><a target="_blank" href="https://twitter.com/Global_SQA" class="icon_twitter" title="">twitter</a><a target="_blank" href="https://www.linkedin.com/company/globalsqa" class="icon_linkedin" title="">linkedin</a><a target="_blank" href="https://plus.google.com/103761557396023531439/posts" class="icon_google" title="">google</a><a target="_blank" href="https://facebook.com/globalsqa" class="icon_facebook" title="">facebook</a>						
+							<div id="powered">Website Designed &amp; Developed by : <a href="https://www.globalsqa.com"> GlobalSQA</a></div>
+							<div class="clear"></div>
+						</div>	  
+					</div>
+				</div>			
+			</div>
+		</div>
+  </div>
+  <!-- Footer::END -->
+  
+  <script type="importmap" id="wp-importmap">
+{"imports":{"@wordpress\/interactivity":"https:\/\/www.globalsqa.com\/wp-includes\/js\/dist\/script-modules\/interactivity\/index.min.js?ver=907ea3b2f317a78b7b9b"}}
+</script>
+<script type="module" src="https://www.globalsqa.com/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/src/contact-form/../../dist/modules/form/view.js?ver=14.8" id="jp-forms-view-js-module"></script>
+<link rel="modulepreload" href="https://www.globalsqa.com/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=907ea3b2f317a78b7b9b" id="@wordpress/interactivity-js-modulepreload"><script type="application/json" id="wp-script-module-data-@wordpress/interactivity">
+{"config":{"jetpack/form":{"error_types":{"is_required":"This field is required.","invalid_form_empty":"The form you are trying to submit is empty.","invalid_form":"Please fill out the form correctly."}}}}
+</script>
+		<div id="jp-carousel-loading-overlay">
+			<div id="jp-carousel-loading-wrapper">
+				<span id="jp-carousel-library-loading">&nbsp;</span>
+			</div>
+		</div>
+		<div class="jp-carousel-overlay" style="display: none;">
+
+		<div class="jp-carousel-container">
+			<!-- The Carousel Swiper -->
+			<div class="jp-carousel-wrap swiper-container jp-carousel-swiper-container jp-carousel-transitions" itemscope="" itemtype="https://schema.org/ImageGallery">
+				<div class="jp-carousel swiper-wrapper"></div>
+				<div class="jp-swiper-button-prev swiper-button-prev">
+					<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<mask id="maskPrev" mask-type="alpha" maskUnits="userSpaceOnUse" x="8" y="6" width="9" height="12">
+							<path d="M16.2072 16.59L11.6496 12L16.2072 7.41L14.8041 6L8.8335 12L14.8041 18L16.2072 16.59Z" fill="white"></path>
+						</mask>
+						<g mask="url(#maskPrev)">
+							<rect x="0.579102" width="23.8823" height="24" fill="#FFFFFF"></rect>
+						</g>
+					</svg>
+				</div>
+				<div class="jp-swiper-button-next swiper-button-next">
+					<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<mask id="maskNext" mask-type="alpha" maskUnits="userSpaceOnUse" x="8" y="6" width="8" height="12">
+							<path d="M8.59814 16.59L13.1557 12L8.59814 7.41L10.0012 6L15.9718 12L10.0012 18L8.59814 16.59Z" fill="white"></path>
+						</mask>
+						<g mask="url(#maskNext)">
+							<rect x="0.34375" width="23.8822" height="24" fill="#FFFFFF"></rect>
+						</g>
+					</svg>
+				</div>
+			</div>
+			<!-- The main close buton -->
+			<div class="jp-carousel-close-hint">
+				<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<mask id="maskClose" mask-type="alpha" maskUnits="userSpaceOnUse" x="5" y="5" width="15" height="14">
+						<path d="M19.3166 6.41L17.9135 5L12.3509 10.59L6.78834 5L5.38525 6.41L10.9478 12L5.38525 17.59L6.78834 19L12.3509 13.41L17.9135 19L19.3166 17.59L13.754 12L19.3166 6.41Z" fill="white"></path>
+					</mask>
+					<g mask="url(#maskClose)">
+						<rect x="0.409668" width="23.8823" height="24" fill="#FFFFFF"></rect>
+					</g>
+				</svg>
+			</div>
+			<!-- Image info, comments and meta -->
+			<div class="jp-carousel-info">
+				<div class="jp-carousel-info-footer">
+					<div class="jp-carousel-pagination-container">
+						<div class="jp-swiper-pagination swiper-pagination"></div>
+						<div class="jp-carousel-pagination"></div>
+					</div>
+					<div class="jp-carousel-photo-title-container">
+						<h2 class="jp-carousel-photo-caption"></h2>
+					</div>
+					<div class="jp-carousel-photo-icons-container">
+						<a href="#" class="jp-carousel-icon-btn jp-carousel-icon-info" aria-label="Toggle photo metadata visibility">
+							<span class="jp-carousel-icon">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<mask id="maskInfo" mask-type="alpha" maskUnits="userSpaceOnUse" x="2" y="2" width="21" height="20">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M12.7537 2C7.26076 2 2.80273 6.48 2.80273 12C2.80273 17.52 7.26076 22 12.7537 22C18.2466 22 22.7046 17.52 22.7046 12C22.7046 6.48 18.2466 2 12.7537 2ZM11.7586 7V9H13.7488V7H11.7586ZM11.7586 11V17H13.7488V11H11.7586ZM4.79292 12C4.79292 16.41 8.36531 20 12.7537 20C17.142 20 20.7144 16.41 20.7144 12C20.7144 7.59 17.142 4 12.7537 4C8.36531 4 4.79292 7.59 4.79292 12Z" fill="white"></path>
+									</mask>
+									<g mask="url(#maskInfo)">
+										<rect x="0.8125" width="23.8823" height="24" fill="#FFFFFF"></rect>
+									</g>
+								</svg>
+							</span>
+						</a>
+												<a href="#" class="jp-carousel-icon-btn jp-carousel-icon-comments" aria-label="Toggle photo comments visibility">
+							<span class="jp-carousel-icon">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<mask id="maskComments" mask-type="alpha" maskUnits="userSpaceOnUse" x="2" y="2" width="21" height="20">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M4.3271 2H20.2486C21.3432 2 22.2388 2.9 22.2388 4V16C22.2388 17.1 21.3432 18 20.2486 18H6.31729L2.33691 22V4C2.33691 2.9 3.2325 2 4.3271 2ZM6.31729 16H20.2486V4H4.3271V18L6.31729 16Z" fill="white"></path>
+									</mask>
+									<g mask="url(#maskComments)">
+										<rect x="0.34668" width="23.8823" height="24" fill="#FFFFFF"></rect>
+									</g>
+								</svg>
+
+								<span class="jp-carousel-has-comments-indicator" aria-label="This image has comments."></span>
+							</span>
+						</a>
+											</div>
+				</div>
+				<div class="jp-carousel-info-extra">
+					<div class="jp-carousel-info-content-wrapper">
+						<div class="jp-carousel-photo-title-container">
+							<h2 class="jp-carousel-photo-title"></h2>
+						</div>
+						<div class="jp-carousel-comments-wrapper">
+															<div id="jp-carousel-comments-loading">
+									<span>Loading Comments...</span>
+								</div>
+								<div class="jp-carousel-comments"></div>
+								<div id="jp-carousel-comment-form-container">
+									<span id="jp-carousel-comment-form-spinner">&nbsp;</span>
+									<div id="jp-carousel-comment-post-results"></div>
+																														<form id="jp-carousel-comment-form">
+												<label for="jp-carousel-comment-form-comment-field" class="screen-reader-text">Write a Comment...</label>
+												<textarea name="comment" class="jp-carousel-comment-form-field jp-carousel-comment-form-textarea" id="jp-carousel-comment-form-comment-field" placeholder="Write a Comment..."></textarea>
+												<div id="jp-carousel-comment-form-submit-and-info-wrapper">
+													<div id="jp-carousel-comment-form-commenting-as">
+																													<fieldset>
+																<label for="jp-carousel-comment-form-email-field">Email (Required)</label>
+																<input type="text" name="email" class="jp-carousel-comment-form-field jp-carousel-comment-form-text-field" id="jp-carousel-comment-form-email-field">
+															</fieldset>
+															<fieldset>
+																<label for="jp-carousel-comment-form-author-field">Name (Required)</label>
+																<input type="text" name="author" class="jp-carousel-comment-form-field jp-carousel-comment-form-text-field" id="jp-carousel-comment-form-author-field">
+															</fieldset>
+															<fieldset>
+																<label for="jp-carousel-comment-form-url-field">Website</label>
+																<input type="text" name="url" class="jp-carousel-comment-form-field jp-carousel-comment-form-text-field" id="jp-carousel-comment-form-url-field">
+															</fieldset>
+																											</div>
+													<input type="submit" name="submit" class="jp-carousel-comment-form-button" id="jp-carousel-comment-form-button-submit" value="Post Comment">
+												</div>
+											</form>
+																											</div>
+													</div>
+						<div class="jp-carousel-image-meta">
+							<div class="jp-carousel-title-and-caption">
+								<div class="jp-carousel-photo-info">
+									<h3 class="jp-carousel-caption" itemprop="caption description"></h3>
+								</div>
+
+								<div class="jp-carousel-photo-description"></div>
+							</div>
+							<ul class="jp-carousel-image-exif" style="display: none;"></ul>
+							<a class="jp-carousel-image-download" href="#" target="_blank" style="display: none;">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<mask id="mask0" mask-type="alpha" maskUnits="userSpaceOnUse" x="3" y="3" width="19" height="18">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M5.84615 5V19H19.7775V12H21.7677V19C21.7677 20.1 20.8721 21 19.7775 21H5.84615C4.74159 21 3.85596 20.1 3.85596 19V5C3.85596 3.9 4.74159 3 5.84615 3H12.8118V5H5.84615ZM14.802 5V3H21.7677V10H19.7775V6.41L9.99569 16.24L8.59261 14.83L18.3744 5H14.802Z" fill="white"></path>
+									</mask>
+									<g mask="url(#mask0)">
+										<rect x="0.870605" width="23.8823" height="24" fill="#FFFFFF"></rect>
+									</g>
+								</svg>
+								<span class="jp-carousel-download-text"></span>
+							</a>
+							<div class="jp-carousel-image-map" style="display: none;"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		</div>
+		<link rel="stylesheet" id="wpr-button-animations-css-css" href="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/css/lib/animations/button-animations.min.css?ver=1.7.1028" type="text/css" media="all">
+<link rel="stylesheet" id="jetpack-carousel-swiper-css-css" href="https://c0.wp.com/p/jetpack/14.8/modules/carousel/swiper-bundle.css" type="text/css" media="all">
+<link rel="stylesheet" id="jetpack-carousel-css" href="https://c0.wp.com/p/jetpack/14.8/modules/carousel/jetpack-carousel.css" type="text/css" media="all">
+<link rel="stylesheet" id="e-animations-css" href="https://www.globalsqa.com/wp-content/plugins/elementor/assets/lib/animations/animations.min.css?ver=3.18.0" type="text/css" media="all">
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/animate/js/app.js?ver=0.5" id="animate-plugin-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/animate-it/assets/js/animo.min.js?ver=1.0.3" id="edsanimate-animo-script-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/animate-it/assets/js/jquery.ba-throttle-debounce.min.js?ver=1.1" id="edsanimate-throttle-debounce-script-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/animate-it/assets/js/viewportchecker.js?ver=1.4.4" id="viewportcheck-script-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/animate-it/assets/js/edsanimate.js?ver=1.4.4" id="edsanimate-script-js"></script>
+<script type="text/javascript" id="edsanimate-site-script-js-extra">
+/* <![CDATA[ */
+var edsanimate_options = {"offset":"75","hide_hz_scrollbar":"1","hide_vl_scrollbar":"0"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/animate-it/assets/js/edsanimate.site.js?ver=1.4.5" id="edsanimate-site-script-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1" id="swv-js"></script>
+<script type="text/javascript" id="contact-form-7-js-before">
+/* <![CDATA[ */
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/www.globalsqa.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1" id="contact-form-7-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/js/lib/particles/particles.js?ver=3.0.6" id="wpr-particles-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/js/lib/jarallax/jarallax.min.js?ver=1.12.7" id="wpr-jarallax-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/js/lib/parallax/parallax.min.js?ver=1.0" id="wpr-parallax-hover-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/wp-smushit/app/assets/js/smush-lazy-load.min.js?ver=3.20.0" id="smush-lazy-load-js"></script>
+<script type="text/javascript" id="jetpack-stats-js-before">
+/* <![CDATA[ */
+_stq = window._stq || [];
+_stq.push([ "view", JSON.parse("{\"v\":\"ext\",\"blog\":\"112270736\",\"post\":\"34707\",\"tz\":\"10\",\"srv\":\"www.globalsqa.com\",\"j\":\"1:14.8\"}") ]);
+_stq.push([ "clickTrackerInit", "112270736", "34707" ]);
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://stats.wp.com/e-202545.js" id="jetpack-stats-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/js/lib/slick/slick.min.js?ver=1.8.1" id="wpr-slick-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/js/lib/marquee/marquee.min.js?ver=1.0" id="wpr-marquee-js"></script>
+<script type="text/javascript" id="jetpack-carousel-js-extra">
+/* <![CDATA[ */
+var jetpackSwiperLibraryPath = {"url":"https:\/\/www.globalsqa.com\/wp-content\/plugins\/jetpack\/_inc\/build\/carousel\/swiper-bundle.min.js"};
+var jetpackCarouselStrings = {"widths":[370,700,1000,1200,1400,2000],"is_logged_in":"","lang":"en","ajaxurl":"https:\/\/www.globalsqa.com\/wp-admin\/admin-ajax.php","nonce":"83a84a951a","display_exif":"1","display_comments":"1","single_image_gallery":"1","single_image_gallery_media_file":"","background_color":"black","comment":"Comment","post_comment":"Post Comment","write_comment":"Write a Comment...","loading_comments":"Loading Comments...","image_label":"Open image in full-screen.","download_original":"View full size <span class=\"photo-size\">{0}<span class=\"photo-size-times\">\u00d7<\/span>{1}<\/span>","no_comment_text":"Please be sure to submit some text with your comment.","no_comment_email":"Please provide an email address to comment.","no_comment_author":"Please provide your name to comment.","comment_post_error":"Sorry, but there was an error posting your comment. Please try again later.","comment_approved":"Your comment was approved.","comment_unapproved":"Your comment is in moderation.","camera":"Camera","aperture":"Aperture","shutter_speed":"Shutter Speed","focal_length":"Focal Length","copyright":"Copyright","comment_registration":"0","require_name_email":"1","login_url":"https:\/\/www.globalsqa.com\/wp-login.php?redirect_to=https%3A%2F%2Fwww.globalsqa.com%2F","blog_id":"1","meta_data":["camera","aperture","shutter_speed","focal_length","copyright"]};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://c0.wp.com/p/jetpack/14.8/_inc/build/carousel/jetpack-carousel.min.js" id="jetpack-carousel-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.18.0" id="elementor-webpack-runtime-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.18.0" id="elementor-frontend-modules-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2" id="elementor-waypoints-js"></script>
+<script type="text/javascript" src="https://c0.wp.com/c/6.7.4/wp-includes/js/jquery/ui/core.min.js" id="jquery-ui-core-js"></script>
+<script type="text/javascript" id="elementor-frontend-js-before">
+/* <![CDATA[ */
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselWrapperAriaLabel":"Carousel | Horizontal scrolling: Arrow Left & Right","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}}},"version":"3.18.0","is_static":false,"experimentalFeatures":{"e_dom_optimization":true,"e_optimized_assets_loading":true,"e_optimized_css_loading":true,"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_swiper_latest":true,"block_editor_assets_optimize":true,"landing-pages":true,"e_image_loading_optimization":true,"e_global_styleguide":true},"urls":{"assets":"https:\/\/www.globalsqa.com\/wp-content\/plugins\/elementor\/assets\/"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":34707,"title":"Home%20-%20GlobalSQA","excerpt":"","featuredImage":false}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.18.0" id="elementor-frontend-js"></script>
+<script type="text/javascript" id="wpr-addons-js-js-extra">
+/* <![CDATA[ */
+var WprConfig = {"ajaxurl":"https:\/\/www.globalsqa.com\/wp-admin\/admin-ajax.php","resturl":"https:\/\/www.globalsqa.com\/wp-json\/wpraddons\/v1","nonce":"2d5cce6b20","addedToCartText":"was added to cart","viewCart":"View Cart","comparePageID":"","comparePageURL":"https:\/\/www.globalsqa.com\/","wishlistPageID":"","wishlistPageURL":"https:\/\/www.globalsqa.com\/","chooseQuantityText":"Please select the required number of items.","site_key":"","is_admin":"","input_empty":"Please fill out this field","select_empty":"Nothing selected","file_empty":"Please upload a file","recaptcha_error":"Recaptcha Error","woo_shop_ppp":"9","woo_shop_cat_ppp":"9","woo_shop_tag_ppp":"9","is_product_category":"","is_product_tag":""};
+/* ]]> */
+</script>
+<script type="text/javascript" data-cfasync="false" src="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/js/frontend.min.js?ver=1.7.1028" id="wpr-addons-js-js"></script>
+<script type="text/javascript" src="https://www.globalsqa.com/wp-content/plugins/royal-elementor-addons/assets/js/modal-popups.min.js?ver=1.7.1028" id="wpr-modal-popups-js-js"></script>
+<script type="text/javascript">
+		/* <![CDATA[ */
+                wow = new WOW(
+                      {
+                        boxClass:     'wow',      	// default wow
+                        animateClass: 'animated',	// default animated
+                        offset:       0,          	// default 0
+                        mobile:       1,       			// default true
+                        live:         1        			// default true
+                      }
+                    )
+                    wow.init();
+		/* ]]> */
+                </script>  
+
+	
+
+</div><span id="elementor-device-mode" class="elementor-screen-only"></span><img src="https://pixel.wp.com/g.gif?v=ext&amp;blog=112270736&amp;post=34707&amp;tz=10&amp;srv=www.globalsqa.com&amp;j=1%3A14.8&amp;host=www.globalsqa.com&amp;ref=&amp;fcp=39696&amp;rand=0.3212531652300039" alt="" width="6" height="5" id="wpstats"><p id="a11y-speak-intro-text" class="a11y-speak-intro-text" style="position: absolute;margin: -1px;padding: 0;height: 1px;width: 1px;overflow: hidden;clip: rect(1px, 1px, 1px, 1px);-webkit-clip-path: inset(50%);clip-path: inset(50%);border: 0;word-wrap: normal !important;" hidden="hidden">Notifications</p><div id="a11y-speak-assertive" class="a11y-speak-region" style="position: absolute;margin: -1px;padding: 0;height: 1px;width: 1px;overflow: hidden;clip: rect(1px, 1px, 1px, 1px);-webkit-clip-path: inset(50%);clip-path: inset(50%);border: 0;word-wrap: normal !important;" aria-live="assertive" aria-relevant="additions text" aria-atomic="true"></div><div id="a11y-speak-polite" class="a11y-speak-region" style="position: absolute;margin: -1px;padding: 0;height: 1px;width: 1px;overflow: hidden;clip: rect(1px, 1px, 1px, 1px);-webkit-clip-path: inset(50%);clip-path: inset(50%);border: 0;word-wrap: normal !important;" aria-live="polite" aria-relevant="additions text" aria-atomic="true"></div></body></html>
