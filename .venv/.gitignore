@@ -5,3 +5,29 @@ pytest_cache/
 allure-results/
 allure-report/
 .venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Pytest
+.pytest_cache/
+cache/
+
+# Allure
+allure-results/
+allure-report/
+
+# Selenium downloads
+drivers/

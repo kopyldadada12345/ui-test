@@ -1,12 +1,11 @@
 import pytest
-
 from src.pages.manager_page import ManagerPage
 
 
 @pytest.mark.ui
 
 def test_sort_customers_by_first_name(driver, base_url):
-    manager_page = ManagerPage(driver).open_page(base_url)
+    manager_page = ManagerPage(driver, base_url).open()
     customers_page = manager_page.go_to_customers()
 
     names_before = customers_page.get_first_names()

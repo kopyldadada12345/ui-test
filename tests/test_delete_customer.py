@@ -1,12 +1,10 @@
 import pytest
-import math
-
 from src.pages.manager_page import ManagerPage
 
 
 @pytest.mark.ui
 def test_delete_customer_closest_to_average_length(driver, base_url):
-    manager_page = ManagerPage(driver).open_page(base_url)
+    manager_page = ManagerPage(driver, base_url).open()
     customers_page = manager_page.go_to_customers()
 
     customers = customers_page.get_customers()
